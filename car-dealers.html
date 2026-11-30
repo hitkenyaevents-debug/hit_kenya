@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register as a Car Hire Dealer | HIT KENYA</title>
+  <meta name="description" content="Register your car hire business with HIT KENYA and showcase your vehicles to customers across Kenya.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#08090b;
+      --bg2:#0d0f13;
+      --card:#101216;
+      --card2:#0f1114;
+      --line:rgba(232,163,23,.35);
+      --gold:#e8a317;
+      --gold-soft:#f3c04b;
+      --text:#f6f2eb;
+      --muted:#b4b7be;
+      --green:#23c562;
+      --radius:24px;
+      --shadow:0 24px 60px rgba(0,0,0,.3);
+      --max:1220px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,system-ui,sans-serif;background:radial-gradient(circle at top, rgba(232,163,23,.08), transparent 30%),var(--bg);color:var(--text)}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{width:min(var(--max), calc(100% - 32px));margin:0 auto}
+    .topbar{position:sticky;top:0;z-index:30;background:rgba(8,9,11,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+    .brand-mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,var(--gold),#ffcf62);display:grid;place-items:center;color:#111;font-size:1.35rem;box-shadow:0 10px 30px rgba(232,163,23,.3)}
+    .brand small{display:block;font-size:.68rem;color:#d9dbe0;letter-spacing:.18em}
+    .nav-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center;color:#d7dae0;font-size:.95rem}
+    .nav-links a:hover,.nav-links a.active{color:var(--gold)}
+    .nav-actions{display:flex;gap:10px;align-items:center}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:999px;border:1px solid transparent;background:var(--gold);color:#111;font-weight:800;cursor:pointer;transition:.22s ease}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(232,163,23,.25)}
+    .btn.outline{background:transparent;border-color:var(--line);color:var(--text)}
+    .btn.small{padding:11px 17px;font-size:.92rem}
+    .hero{padding:28px 0 18px}
+    .hero-card{position:relative;min-height:540px;border-radius:32px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#111}
+    .hero-bg{position:absolute;inset:0;background:
+      linear-gradient(90deg, rgba(8,9,11,.92) 0%, rgba(8,9,11,.72) 35%, rgba(8,9,11,.28) 65%, rgba(8,9,11,.55) 100%),
+      url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85') center/cover no-repeat}
+    .hero-content{position:relative;z-index:1;max-width:720px;padding:40px 34px 38px;display:flex;flex-direction:column;justify-content:space-between;min-height:540px}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.92rem;text-transform:uppercase;letter-spacing:.14em;color:var(--gold);font-weight:800}
+    h1,h2,h3,h4,p{margin:0}
+    h1{font-size:clamp(2.7rem,6vw,5rem);line-height:.95;letter-spacing:-.05em;max-width:10ch;margin-top:16px}
+    h1 .accent{color:var(--gold)}
+    .hero-copy{font-size:1.12rem;line-height:1.65;color:#f1f1f1;max-width:56ch;margin:18px 0 22px}
+    .script{font-family:"Playfair Display",serif;font-style:italic;font-weight:600;color:#ffd777}
+    .hero-note{display:flex;gap:18px;flex-wrap:wrap;color:#e8ebf0;font-size:.95rem;margin-top:16px}
+    .hero-note span{padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1)}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+    .section{padding:26px 0}
+    .section-title{font-size:clamp(1.9rem,3vw,3.2rem);letter-spacing:-.04em;line-height:1.02;margin-bottom:12px}
+    .section-intro{max-width:68ch;color:var(--muted);line-height:1.7}
+    .mini-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:22px}
+    .mini-card{background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015));border:1px solid var(--line);border-radius:24px;padding:18px 16px;min-height:152px;box-shadow:var(--shadow)}
+    .mini-icon{width:52px;height:52px;border-radius:18px;display:grid;place-items:center;background:rgba(232,163,23,.12);border:1px solid rgba(232,163,23,.3);font-size:1.3rem;margin-bottom:14px}
+    .mini-card h3{font-size:1.02rem;line-height:1.2;margin-bottom:7px}
+    .mini-card p{font-size:.92rem;color:var(--muted);line-height:1.55}
+    .two-col{display:grid;grid-template-columns:1.03fr .97fr;gap:18px;margin-top:26px}
+    .panel{background:linear-gradient(180deg, rgba(15,17,20,.98), rgba(11,13,16,.98));border:1px solid var(--line);border-radius:30px;overflow:hidden;box-shadow:var(--shadow)}
+    .panel-photo{aspect-ratio:16/8.2;object-fit:cover;width:100%}
+    .panel-body{padding:24px}
+    .panel h2{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.02;letter-spacing:-.04em;margin-bottom:14px}
+    .panel h2 .accent{color:var(--gold)}
+    .checklist{display:grid;gap:10px;margin-top:14px}
+    .checklist li{list-style:none;display:flex;gap:10px;align-items:flex-start;color:#eceef2;line-height:1.55}
+    .checklist li::before{content:'✓';color:var(--gold);font-weight:900;margin-top:1px}
+    .steps{display:grid;gap:12px;margin-top:6px}
+    .step{display:grid;grid-template-columns:46px 1fr;gap:12px;align-items:flex-start;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+    .step:last-child{border-bottom:none}
+    .step-num{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#101114;font-weight:900}
+    .step p{margin-top:4px;color:var(--muted);line-height:1.5;font-size:.95rem}
+    .cta-band{margin-top:22px;background:linear-gradient(90deg, rgba(13,15,19,.94), rgba(13,15,19,.55)),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1800&q=85') center/cover no-repeat;border:1px solid var(--line);border-radius:30px;padding:28px 26px;display:flex;align-items:center;justify-content:space-between;gap:20px;box-shadow:var(--shadow)}
+    .cta-band h3{font-size:clamp(1.5rem,2.4vw,2.4rem);letter-spacing:-.03em;margin-bottom:8px}
+    .cta-band p{color:#dddfe5;max-width:54ch;line-height:1.65}
+    .triple-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+    .info-card{background:linear-gradient(180deg, rgba(16,18,22,.96), rgba(11,13,16,.98));border:1px solid var(--line);border-radius:26px;padding:22px;box-shadow:var(--shadow)}
+    .info-card h4{font-size:1.1rem;margin-bottom:12px;letter-spacing:-.02em}
+    .info-card ul{padding:0;margin:0;display:grid;gap:10px}
+    .info-card li{list-style:none;color:#dde0e6;line-height:1.55;display:flex;gap:10px}
+    .info-card li::before{content:'•';color:var(--gold);font-weight:900}
+    .register{display:grid;grid-template-columns:.8fr 1.2fr;gap:18px;align-items:start;margin-top:24px}
+    .register-aside{position:sticky;top:88px;background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015));border:1px solid var(--line);border-radius:28px;padding:24px;box-shadow:var(--shadow)}
+    .register-aside p{color:var(--muted);line-height:1.7;margin-top:12px}
+    .register-bullets{display:grid;gap:12px;margin-top:18px}
+    .register-bullets span{display:flex;gap:10px;align-items:flex-start;color:#ebedf2;font-size:.95rem;line-height:1.55}
+    .register-bullets span::before{content:'↗';color:var(--gold);font-weight:900}
+    .form-card{background:#f8f7f4;color:#121316;border-radius:30px;padding:24px;border:1px solid rgba(0,0,0,.08);box-shadow:var(--shadow)}
+    .form-card h3{font-size:1.9rem;letter-spacing:-.03em;margin-bottom:8px}
+    .form-card p{color:#50545c;line-height:1.65;margin-bottom:18px}
+    .form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .field{display:grid;gap:8px}
+    .field.full{grid-column:1/-1}
+    label{font-size:.9rem;font-weight:700;color:#16181d}
+    input, select, textarea{width:100%;padding:14px 15px;border-radius:16px;border:1px solid #d4d7dd;background:#fff;font:inherit;color:#121316;outline:none;transition:.18s ease}
+    input:focus, select:focus, textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(232,163,23,.18)}
+    textarea{min-height:136px;resize:vertical}
+    .helper{font-size:.82rem;color:#6a6f78}
+    .submit-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:18px}
+    .form-status{font-size:.92rem;color:#4c525a}
+    .footer{margin-top:34px;padding:34px 0 40px;border-top:1px solid rgba(255,255,255,.08)}
+    .footer-grid{display:grid;grid-template-columns:1.1fr .8fr .8fr;gap:18px}
+    .foot-card{background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015));border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:20px}
+    .foot-card h4{margin-bottom:12px;font-size:.95rem;text-transform:uppercase;letter-spacing:.12em;color:#d5d9df}
+    .foot-card p,.foot-card a{color:#b7bcc6;line-height:1.75}
+    .foot-card a:hover{color:var(--gold)}
+    .copyright{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:18px;color:#8f95a0;font-size:.9rem}
+    @media (max-width: 1120px){.mini-grid{grid-template-columns:repeat(3,1fr)}.register{grid-template-columns:1fr}.register-aside{position:static}.footer-grid{grid-template-columns:1fr 1fr}}
+    @media (max-width: 860px){.nav{flex-wrap:wrap}.nav-links{order:3;width:100%;justify-content:center}.two-col,.triple-grid,.footer-grid,.mini-grid,.form-grid{grid-template-columns:1fr 1fr}.hero-card,.hero-content{min-height:auto}.hero-content{padding:28px 22px}.cta-band{flex-direction:column;align-items:flex-start}.register{grid-template-columns:1fr}}
+    @media (max-width: 620px){.two-col,.triple-grid,.footer-grid,.mini-grid,.form-grid{grid-template-columns:1fr}.nav{padding:12px 0}.nav-actions{width:100%;justify-content:flex-end}.hero{padding-top:18px}.hero-card{border-radius:24px}.hero-content{padding:22px 18px}.panel,.form-card,.register-aside,.mini-card,.info-card,.cta-band{border-radius:22px}.btn{width:100%}.btn.small{width:auto}.hero-actions{display:grid}.copyright{font-size:.82rem}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="HIT KENYA home">
+        <span class="brand-mark">👑</span>
+        <span>HIT KENYA<small>Car Hire Dealers</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="index.html#events">Events</a>
+        <a href="index.html#marketplace">Marketplace</a>
+        <a href="index.html#work" class="active">Services</a>
+        <a href="partnerships.html">Partnerships</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn outline small" href="index.html#work">← Back</a>
+        <a class="btn small" href="#dealer-form">Register now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-bg" aria-hidden="true"></div>
+          <div class="hero-content">
+            <div>
+              <div class="eyebrow">🚗 HIT KENYA CAR HIRE DEALERS</div>
+              <h1>Register as a <span class="accent">car hire</span> dealer</h1>
+              <p class="hero-copy">Showcase your vehicles, build customer trust and grow your bookings with HIT KENYA. Create a verified dealer presence designed for Kenyan customers looking for reliable transport.</p>
+              <div class="hero-actions">
+                <a class="btn" href="#dealer-form">Register now →</a>
+                <a class="btn outline" href="#how-it-works">How it works</a>
+              </div>
+            </div>
+            <div class="hero-note">
+              <span>Trusted dealer profile setup</span>
+              <span>Vehicle listing support</span>
+              <span>WhatsApp-first enquiries</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Built to help dealers look <span class="script">credible</span> online.</h2>
+        <p class="section-intro">This page gives car hire businesses a clean way to join the HIT KENYA ecosystem. The layout is compact, mobile friendly and focused on vehicle visibility, customer trust and easier enquiry handling.</p>
+        <div class="mini-grid">
+          <article class="mini-card"><div class="mini-icon">🚘</div><h3>Showcase your inventory</h3><p>Display vehicle details, pricing direction, location and clean car photos.</p></article>
+          <article class="mini-card"><div class="mini-icon">📣</div><h3>Reach more customers</h3><p>Connect with travellers, event guests and local clients across Kenya.</p></article>
+          <article class="mini-card"><div class="mini-icon">🛡️</div><h3>Build credibility</h3><p>Verified dealer profiles help customers feel confident before booking.</p></article>
+          <article class="mini-card"><div class="mini-icon">📈</div><h3>Grow your business</h3><p>Bring enquiries into one place and promote your best vehicles better.</p></article>
+          <article class="mini-card"><div class="mini-icon">🌍</div><h3>Local & regional exposure</h3><p>Be visible to users searching transport services for events and travel.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="container two-col">
+        <article class="panel">
+          <img class="panel-photo" src="https://images.unsplash.com/photo-1502161254066-6c74afbf07aa?auto=format&fit=crop&w=1400&q=85" alt="Professional car consultant standing beside vehicles">
+          <div class="panel-body">
+            <div class="eyebrow">Why dealers choose HIT KENYA</div>
+            <h2>Why dealers <span class="accent">choose</span> HIT KENYA</h2>
+            <ul class="checklist">
+              <li>Verified dealer profiles that present your business professionally.</li>
+              <li>Dedicated listing support for vehicle details, photos and location.</li>
+              <li>Access to customers searching for transport for events, travel and business needs.</li>
+              <li>Promotion opportunities through the wider HIT KENYA ecosystem.</li>
+              <li>Easy WhatsApp-led enquiries for faster conversation and follow-up.</li>
+            </ul>
+            <div style="margin-top:18px"><a class="btn small outline" href="#dealer-form">Learn more →</a></div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-body">
+            <div class="eyebrow">How to register</div>
+            <h2>How the process <span class="accent">works</span></h2>
+            <div class="steps">
+              <div class="step"><div class="step-num">1</div><div><strong>Create your dealer request.</strong><p>Enter your business and contact details so HIT KENYA can review your application.</p></div></div>
+              <div class="step"><div class="step-num">2</div><div><strong>Select service type.</strong><p>Choose car hire and tell us the vehicles or categories you want to list.</p></div></div>
+              <div class="step"><div class="step-num">3</div><div><strong>Share business information.</strong><p>Add your operating area, availability style and any important vehicle details.</p></div></div>
+              <div class="step"><div class="step-num">4</div><div><strong>Verification review.</strong><p>HIT KENYA checks the submission before the dealer profile goes live.</p></div></div>
+              <div class="step"><div class="step-num">5</div><div><strong>Start receiving enquiries.</strong><p>Approved listings can begin attracting booking interest from customers.</p></div></div>
+            </div>
+            <div style="margin-top:18px"><a class="btn small" href="#dealer-form">Register now →</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <div class="eyebrow">Your vehicles, your platform</div>
+            <h3>Bring your car hire business onto HIT KENYA.</h3>
+            <p>Register once, present your fleet professionally and make it easier for customers to find you when they need a ride for events, travel or everyday bookings.</p>
+          </div>
+          <a class="btn" href="#dealer-form">Register as a dealer →</a>
+        </div>
+
+        <div class="triple-grid">
+          <article class="info-card">
+            <h4>Dealer benefits</h4>
+            <ul>
+              <li>Dealer profile setup support.</li>
+              <li>Clear presentation for cars, pricing direction and availability.</li>
+              <li>Feature opportunities inside the HIT KENYA ecosystem.</li>
+              <li>Better visibility with serious customers.</li>
+            </ul>
+          </article>
+          <article class="info-card">
+            <h4>Recommended documents</h4>
+            <ul>
+              <li>Business registration details or trading name.</li>
+              <li>National ID for the account owner or manager.</li>
+              <li>Proof of business address or operating location.</li>
+              <li>Vehicle details and clear current photographs.</li>
+            </ul>
+          </article>
+          <article class="info-card">
+            <h4>Verified dealers only</h4>
+            <ul>
+              <li>Applications are reviewed before publication.</li>
+              <li>Dealer details help improve customer trust.</li>
+              <li>Listings should be accurate, current and professional.</li>
+              <li>HIT KENYA may request extra clarification before approval.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="dealer-form">
+      <div class="container register">
+        <aside class="register-aside">
+          <div class="eyebrow">Dealer registration</div>
+          <h2 class="section-title" style="font-size:clamp(1.8rem,3vw,2.7rem);margin-top:10px">Ready to join HIT KENYA?</h2>
+          <p>Fill in the registration request and we will prepare your dealer enquiry for WhatsApp so you can send it directly to the HIT KENYA team.</p>
+          <div class="register-bullets">
+            <span>Simple, mobile-friendly request form.</span>
+            <span>Designed for real dealers, not generic marketplace forms.</span>
+            <span>Clear path for review before your listing goes live.</span>
+          </div>
+        </aside>
+        <div class="form-card">
+          <h3>Register your car hire business</h3>
+          <p>Use accurate details so the HIT KENYA team can review your request properly.</p>
+          <form id="dealerForm">
+            <div class="form-grid">
+              <div class="field"><label for="fullName">Full name</label><input id="fullName" name="fullName" required placeholder="Your full name"></div>
+              <div class="field"><label for="businessName">Business / dealer name</label><input id="businessName" name="businessName" required placeholder="Dealer or business name"></div>
+              <div class="field"><label for="phone">Phone / WhatsApp</label><input id="phone" name="phone" required placeholder="07XX XXX XXX or +254..."></div>
+              <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" required placeholder="you@example.com"></div>
+              <div class="field"><label for="location">Operating location</label><input id="location" name="location" required placeholder="Nairobi, Mombasa, Kisumu..."></div>
+              <div class="field"><label for="vehicleType">Vehicle type</label><select id="vehicleType" name="vehicleType" required><option value="">Select a category</option><option>Saloons</option><option>SUVs</option><option>Executive cars</option><option>Vans / shuttles</option><option>4x4 / safari vehicles</option><option>Mixed fleet</option></select></div>
+              <div class="field full"><label for="fleet">Vehicle details</label><textarea id="fleet" name="fleet" required placeholder="List the make, model, year, seating or any important fleet details."></textarea></div>
+              <div class="field full"><label for="notes">Extra notes</label><textarea id="notes" name="notes" placeholder="Add anything else you want HIT KENYA to know."></textarea><div class="helper">Tip: after sending the WhatsApp message, you can share clear HD car photos directly in the chat.</div></div>
+            </div>
+            <div class="submit-row">
+              <button class="btn" type="submit">Send registration via WhatsApp →</button>
+              <span id="formStatus" class="form-status" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="foot-card">
+          <h4>HIT KENYA</h4>
+          <p>Events. Experiences. Culture.</p>
+          <p>Discover entertainment, connect with creators and find opportunities across Kenya.</p>
+        </div>
+        <div class="foot-card">
+          <h4>Quick links</h4>
+          <p><a href="index.html">Home</a><br><a href="partnerships.html">Partnerships</a><br><a href="about.html">About us</a><br><a href="contact.html">Contact</a></p>
+        </div>
+        <div class="foot-card">
+          <h4>Contact</h4>
+          <p><a href="https://wa.me/254797068736?text=Hello%20HIT%20KENYA%2C%20I%20want%20to%20register%20as%20a%20car%20hire%20dealer." target="_blank" rel="noopener noreferrer">WhatsApp us</a><br><a href="mailto:hitkenyaevents@gmail.com">hitkenyaevents@gmail.com</a><br>Nairobi, Kenya, Eastern Africa</p>
+        </div>
+      </div>
+      <div class="copyright">
+        <span>© 2026 HIT KENYA. All rights reserved.</span>
+        <span>Car hire dealer registration</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('dealerForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const form=e.currentTarget;
+      if(!form.reportValidity()) return;
+      const f=new FormData(form);
+      const text=[
+        'Hello HIT KENYA, I want to register as a car hire dealer.',
+        '',
+        'Full name: '+f.get('fullName'),
+        'Business / dealer name: '+f.get('businessName'),
+        'Phone / WhatsApp: '+f.get('phone'),
+        'Email: '+f.get('email'),
+        'Operating location: '+f.get('location'),
+        'Vehicle type: '+f.get('vehicleType'),
+        'Vehicle details: '+f.get('fleet'),
+        'Extra notes: '+(f.get('notes')||'N/A')
+      ].join('\n');
+      document.getElementById('formStatus').textContent='Opening WhatsApp...';
+      window.open('https://wa.me/254797068736?text='+encodeURIComponent(text),'_blank','noopener');
+      setTimeout(()=>document.getElementById('formStatus').textContent='WhatsApp opened. Please press Send to complete your request.',500);
+    });
+  </script>
+</body>
+</html>
