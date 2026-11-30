@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register as an Airbnb & Stays Dealer | HIT KENYA</title>
+  <meta name="description" content="Register your Airbnb, villa, apartment, cottage or stay with HIT KENYA and reach more guests across Kenya.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#08090b;--card:#101216;--line:rgba(232,163,23,.35);--gold:#e8a317;--text:#f6f2eb;--muted:#b4b7be;--radius:24px;--shadow:0 24px 60px rgba(0,0,0,.3);--max:1220px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;background:radial-gradient(circle at top, rgba(232,163,23,.08), transparent 30%),#08090b;color:var(--text)}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+    .container{width:min(var(--max), calc(100% - 32px));margin:0 auto}.topbar{position:sticky;top:0;z-index:30;background:rgba(8,9,11,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}.brand-mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,var(--gold),#ffcf62);display:grid;place-items:center;color:#111;font-size:1.35rem;box-shadow:0 10px 30px rgba(232,163,23,.3)}.brand small{display:block;font-size:.68rem;color:#d9dbe0;letter-spacing:.18em}.nav-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center;color:#d7dae0;font-size:.95rem}.nav-links a:hover,.nav-links a.active{color:var(--gold)}.nav-actions{display:flex;gap:10px;align-items:center}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:999px;border:1px solid transparent;background:var(--gold);color:#111;font-weight:800;cursor:pointer;transition:.22s ease}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(232,163,23,.25)}.btn.outline{background:transparent;border-color:var(--line);color:var(--text)}.btn.small{padding:11px 17px;font-size:.92rem}
+    .hero{padding:28px 0 18px}.hero-card{position:relative;min-height:560px;border-radius:32px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#111}.hero-bg{position:absolute;inset:0;background:linear-gradient(90deg, rgba(8,9,11,.94) 0%, rgba(8,9,11,.74) 40%, rgba(8,9,11,.24) 70%, rgba(8,9,11,.6) 100%),url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1800&q=85') center/cover no-repeat}.hero-content{position:relative;z-index:1;max-width:760px;padding:40px 34px 38px;display:flex;flex-direction:column;justify-content:space-between;min-height:560px}.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.92rem;text-transform:uppercase;letter-spacing:.14em;color:var(--gold);font-weight:800}
+    h1,h2,h3,h4,p{margin:0}h1{font-size:clamp(2.6rem,5.7vw,4.8rem);line-height:.95;letter-spacing:-.05em;max-width:11ch;margin-top:16px}h1 .accent{color:var(--gold)}.hero-copy{font-size:1.12rem;line-height:1.65;color:#f1f1f1;max-width:58ch;margin:18px 0 22px}.script{font-family:"Playfair Display",serif;font-style:italic;font-weight:600;color:#ffd777}.hero-note{display:flex;gap:18px;flex-wrap:wrap;color:#e8ebf0;font-size:.95rem;margin-top:16px}.hero-note span{padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1)}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+    .section{padding:26px 0}.section-title{font-size:clamp(1.9rem,3vw,3.1rem);letter-spacing:-.04em;line-height:1.02;margin-bottom:12px}.section-intro{max-width:68ch;color:var(--muted);line-height:1.7}
+    .mini-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:22px}.mini-card{background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015));border:1px solid var(--line);border-radius:24px;padding:18px 16px;min-height:152px;box-shadow:var(--shadow)}.mini-icon{width:52px;height:52px;border-radius:18px;display:grid;place-items:center;background:rgba(232,163,23,.12);border:1px solid rgba(232,163,23,.3);font-size:1.3rem;margin-bottom:14px}.mini-card h3{font-size:1.02rem;line-height:1.2;margin-bottom:7px}.mini-card p{font-size:.92rem;color:var(--muted);line-height:1.55}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}.panel{background:linear-gradient(180deg, rgba(15,17,20,.98), rgba(11,13,16,.98));border:1px solid var(--line);border-radius:30px;overflow:hidden;box-shadow:var(--shadow)}.panel-photo{aspect-ratio:16/8.2;object-fit:cover;width:100%}.panel-body{padding:24px}.panel h2{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.02;letter-spacing:-.04em;margin-bottom:14px}.panel h2 .accent{color:var(--gold)}.checklist{display:grid;gap:10px;margin-top:14px}.checklist li{list-style:none;display:flex;gap:10px;align-items:flex-start;color:#eceef2;line-height:1.55}.checklist li::before{content:'✓';color:var(--gold);font-weight:900;margin-top:1px}
+    .steps{display:grid;gap:12px;margin-top:6px}.step{display:grid;grid-template-columns:46px 1fr;gap:12px;align-items:flex-start;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.08)}.step:last-child{border-bottom:none}.step-num{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#101114;font-weight:900}.step p{margin-top:4px;color:var(--muted);line-height:1.5;font-size:.95rem}
+    .property-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:22px}.property-card{border:1px solid var(--line);border-radius:24px;overflow:hidden;background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015));box-shadow:var(--shadow)}.property-card img{aspect-ratio:1.18/1;object-fit:cover;width:100%}.property-card div{padding:12px 14px}.property-card h4{font-size:.98rem;margin-bottom:5px}.property-card p{color:var(--muted);font-size:.87rem;line-height:1.5}
+    .travel-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;margin-top:22px}.travel-card{background:linear-gradient(180deg, rgba(16,18,22,.96), rgba(11,13,16,.98));border:1px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:var(--shadow)}.travel-card.split{display:grid;grid-template-columns:.8fr 1.2fr}.travel-card .body{padding:22px}.travel-card h3{font-size:clamp(1.5rem,2.4vw,2.2rem);letter-spacing:-.03em;margin-bottom:10px}.travel-card p{color:#dde1e8;line-height:1.62}.travel-card .body small{color:var(--gold);font-size:.9rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em}.travel-card .side-photo{height:100%;object-fit:cover}
+    .docs-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:22px}.doc-card{background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015));border:1px solid var(--line);border-radius:24px;padding:18px 16px;box-shadow:var(--shadow)}.doc-card h4{font-size:.97rem;margin-bottom:8px}.doc-card p{font-size:.88rem;color:var(--muted);line-height:1.55}
+    .register{display:grid;grid-template-columns:.82fr 1.18fr;gap:18px;align-items:start;margin-top:24px}.register-aside{position:sticky;top:88px;background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015));border:1px solid var(--line);border-radius:28px;padding:24px;box-shadow:var(--shadow)}.register-aside p{color:var(--muted);line-height:1.7;margin-top:12px}.register-bullets{display:grid;gap:12px;margin-top:18px}.register-bullets span{display:flex;gap:10px;align-items:flex-start;color:#ebedf2;font-size:.95rem;line-height:1.55}.register-bullets span::before{content:'↗';color:var(--gold);font-weight:900}
+    .form-card{background:#f8f7f4;color:#121316;border-radius:30px;padding:24px;border:1px solid rgba(0,0,0,.08);box-shadow:var(--shadow)}.form-card h3{font-size:1.9rem;letter-spacing:-.03em;margin-bottom:8px}.form-card p{color:#50545c;line-height:1.65;margin-bottom:18px}.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.field{display:grid;gap:8px}.field.full{grid-column:1/-1}label{font-size:.9rem;font-weight:700;color:#16181d}input,select,textarea{width:100%;padding:14px 15px;border-radius:16px;border:1px solid #d4d7dd;background:#fff;font:inherit;color:#121316;outline:none;transition:.18s ease}input:focus,select:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(232,163,23,.18)}textarea{min-height:136px;resize:vertical}.helper{font-size:.82rem;color:#6a6f78}.submit-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:18px}.form-status{font-size:.92rem;color:#4c525a}
+    .footer{margin-top:34px;padding:34px 0 40px;border-top:1px solid rgba(255,255,255,.08)}.footer-grid{display:grid;grid-template-columns:1.1fr .8fr .8fr;gap:18px}.foot-card{background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015));border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:20px}.foot-card h4{margin-bottom:12px;font-size:.95rem;text-transform:uppercase;letter-spacing:.12em;color:#d5d9df}.foot-card p,.foot-card a{color:#b7bcc6;line-height:1.75}.foot-card a:hover{color:var(--gold)}.copyright{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:18px;color:#8f95a0;font-size:.9rem}
+    @media (max-width:1120px){.mini-grid,.property-grid,.docs-grid{grid-template-columns:repeat(3,1fr)}.register{grid-template-columns:1fr}.register-aside{position:static}.footer-grid{grid-template-columns:1fr 1fr}}
+    @media (max-width:860px){.nav{flex-wrap:wrap}.nav-links{order:3;width:100%;justify-content:center}.two-col,.travel-grid,.form-grid{grid-template-columns:1fr}.hero-card,.hero-content{min-height:auto}.hero-content{padding:28px 22px}.travel-card.split{grid-template-columns:1fr}.register{grid-template-columns:1fr}.property-grid,.docs-grid,.mini-grid{grid-template-columns:1fr 1fr}}
+    @media (max-width:620px){.property-grid,.docs-grid,.mini-grid,.footer-grid,.form-grid{grid-template-columns:1fr}.nav{padding:12px 0}.nav-actions{width:100%;justify-content:flex-end}.hero{padding-top:18px}.hero-card{border-radius:24px}.hero-content{padding:22px 18px}.panel,.form-card,.register-aside,.mini-card,.doc-card,.property-card,.travel-card,.foot-card{border-radius:22px}.btn{width:100%}.btn.small{width:auto}.hero-actions{display:grid}.copyright{font-size:.82rem}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="HIT KENYA home"><span class="brand-mark">⌂</span><span>HIT KENYA<small>Airbnb & Stays Dealers</small></span></a>
+      <nav class="nav-links" aria-label="Primary"><a href="index.html">Home</a><a href="index.html#events">Events</a><a href="index.html#marketplace">Marketplace</a><a href="index.html#work" class="active">Services</a><a href="partnerships.html">Partnerships</a></nav>
+      <div class="nav-actions"><a class="btn outline small" href="index.html#work">← Back</a><a class="btn small" href="#stay-form">Register now</a></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-bg" aria-hidden="true"></div>
+          <div class="hero-content">
+            <div>
+              <div class="eyebrow">🏡 AIRBNB & STAYS DEALERS</div>
+              <h1>Register as an <span class="accent">Airbnb & stays</span> dealer</h1>
+              <p class="hero-copy">List your properties, reach local and travelling guests and grow your hospitality business with HIT KENYA. Present your stay clearly with realistic photos, good information and a professional dealer presence.</p>
+              <div class="hero-actions"><a class="btn" href="#stay-form">Register now →</a><a class="btn outline" href="#how-it-works">How it works</a></div>
+            </div>
+            <div class="hero-note"><span>Property listing support</span><span>Guest-ready presentation</span><span>WhatsApp-first enquiries</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Made for hosts who want to look <span class="script">professional</span>.</h2>
+        <p class="section-intro">This page helps stays, apartments, villas and accommodation providers register with HIT KENYA in a cleaner way. The content is compact, mobile friendly and focused on clear property visuals and trustworthy listings.</p>
+        <div class="mini-grid">
+          <article class="mini-card"><div class="mini-icon">🌍</div><h3>Global reach</h3><p>Get listed for both Kenyan guests and travellers looking for stays.</p></article>
+          <article class="mini-card"><div class="mini-icon">💳</div><h3>Secure booking flow</h3><p>Present your stay in a way that feels more trusted and organised.</p></article>
+          <article class="mini-card"><div class="mini-icon">📣</div><h3>Marketing support</h3><p>Boost your visibility through the wider HIT KENYA digital ecosystem.</p></article>
+          <article class="mini-card"><div class="mini-icon">🗂️</div><h3>Easy management</h3><p>Share your property details, amenities and availability clearly.</p></article>
+          <article class="mini-card"><div class="mini-icon">🛡️</div><h3>Trusted platform</h3><p>Verified information helps guests feel more confident booking.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="container two-col">
+        <article class="panel">
+          <img class="panel-photo" src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1400&q=85" alt="Bright stylish apartment bedroom interior">
+          <div class="panel-body">
+            <div class="eyebrow">Why choose HIT KENYA?</div>
+            <h2>Why hosts <span class="accent">choose</span> HIT KENYA</h2>
+            <ul class="checklist">
+              <li>Verified property listings for more trust and cleaner presentation.</li>
+              <li>Visibility to both local guests and visitors searching within Kenya.</li>
+              <li>Professional support for getting your listing information right.</li>
+              <li>Special exposure opportunities through the HIT KENYA network.</li>
+              <li>Access to guests looking for travel, event and weekend experiences.</li>
+            </ul>
+            <div style="margin-top:18px"><a class="btn small outline" href="#stay-form">Learn more →</a></div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-body">
+            <div class="eyebrow">How to register</div>
+            <h2>Get started in <span class="accent">five</span> simple steps</h2>
+            <div class="steps">
+              <div class="step"><div class="step-num">1</div><div><strong>Create your account request.</strong><p>Provide the business or host contact details for your stay listing.</p></div></div>
+              <div class="step"><div class="step-num">2</div><div><strong>Add property details.</strong><p>Share your location, property type, amenities and a short description.</p></div></div>
+              <div class="step"><div class="step-num">3</div><div><strong>Verification review.</strong><p>HIT KENYA checks the information before the listing is approved.</p></div></div>
+              <div class="step"><div class="step-num">4</div><div><strong>Set your rates and availability style.</strong><p>Describe how you price and whether guests need to enquire first.</p></div></div>
+              <div class="step"><div class="step-num">5</div><div><strong>Submit and go live.</strong><p>Once approved, your property can begin attracting guest enquiries.</p></div></div>
+            </div>
+            <div style="margin-top:18px"><a class="btn small" href="#stay-form">Register now →</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Property types.</h2>
+        <p class="section-intro">List any type of accommodation and present it with clear, realistic photos that help guests understand the experience before they enquire.</p>
+        <div class="property-grid">
+          <article class="property-card"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=85" alt="Home and villa"><div><h4>Homes & villas</h4><p>Comfortable stays for families and groups.</p></div></article>
+          <article class="property-card"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=85" alt="Apartment"><div><h4>Apartments</h4><p>Urban spaces for short and medium stays.</p></div></article>
+          <article class="property-card"><img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=900&q=85" alt="Cottage"><div><h4>Cottages</h4><p>Cozy, relaxed options with character.</p></div></article>
+          <article class="property-card"><img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=900&q=85" alt="Boutique hotel"><div><h4>Boutique hotels</h4><p>Smaller premium hospitality offerings.</p></div></article>
+          <article class="property-card"><img src="https://images.unsplash.com/photo-1522798514-97ceb8c4f1c8?auto=format&fit=crop&w=900&q=85" alt="Unique stay"><div><h4>Unique stays</h4><p>Distinctive places guests remember.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container travel-grid">
+        <article class="travel-card split">
+          <img class="side-photo" src="https://images.unsplash.com/photo-1519452575417-564c1401ecc0?auto=format&fit=crop&w=900&q=85" alt="Traveller using phone while planning stay">
+          <div class="body">
+            <small>Travellers are looking for you</small>
+            <h3>Turn your property into a stronger business.</h3>
+            <p>Increase your booking opportunities, showcase your location properly and connect with guests who are already looking for accommodation, events and travel experiences across Kenya.</p>
+            <ul class="checklist" style="margin-top:14px">
+              <li>Increase visibility and booking enquiries.</li>
+              <li>Showcase your location, rooms and amenities clearly.</li>
+              <li>Reach local and international travellers.</li>
+              <li>Get presentation support that feels more professional.</li>
+            </ul>
+            <div style="margin-top:18px"><a class="btn small" href="#stay-form">Become a host →</a></div>
+          </div>
+        </article>
+        <article class="travel-card">
+          <img class="panel-photo" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85" alt="Landscape destination inspiring travel">
+          <div class="body">
+            <small>Host on HIT KENYA</small>
+            <h3>Show guests what makes your stay worth booking.</h3>
+            <p>Join a growing listing ecosystem focused on real places, clear images and an experience-led way of discovering where to stay in Kenya.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="container">
+        <div class="docs-grid">
+          <article class="doc-card"><h4>National ID / passport</h4><p>For the host or the main account manager.</p></article>
+          <article class="doc-card"><h4>Property ownership or proof of control</h4><p>Title deed, agreement or other relevant proof.</p></article>
+          <article class="doc-card"><h4>Business registration</h4><p>If applicable for the operating business.</p></article>
+          <article class="doc-card"><h4>Property photos</h4><p>Clear interior and exterior HD images.</p></article>
+          <article class="doc-card"><h4>Bank or payout details</h4><p>Used later if payment handling is activated.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stay-form">
+      <div class="container register">
+        <aside class="register-aside">
+          <div class="eyebrow">Stay registration</div>
+          <h2 class="section-title" style="font-size:clamp(1.8rem,3vw,2.7rem);margin-top:10px">Ready to list your stay?</h2>
+          <p>Fill in the registration request and HIT KENYA will prepare your enquiry for WhatsApp so you can send it directly to the team.</p>
+          <div class="register-bullets"><span>Simple request flow for stays, apartments and villas.</span><span>Focused on clear listing details instead of a cluttered marketplace flow.</span><span>Designed to help the team review your property faster.</span></div>
+        </aside>
+        <div class="form-card">
+          <h3>Register your Airbnb / stay</h3>
+          <p>Use accurate details so the HIT KENYA team can review your listing request properly.</p>
+          <form id="stayForm">
+            <div class="form-grid">
+              <div class="field"><label for="fullName">Full name</label><input id="fullName" name="fullName" required placeholder="Your full name"></div>
+              <div class="field"><label for="businessName">Host / business name</label><input id="businessName" name="businessName" required placeholder="Host or property business"></div>
+              <div class="field"><label for="phone">Phone / WhatsApp</label><input id="phone" name="phone" required placeholder="07XX XXX XXX or +254..."></div>
+              <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" required placeholder="you@example.com"></div>
+              <div class="field"><label for="location">Property location</label><input id="location" name="location" required placeholder="Area, town or county"></div>
+              <div class="field"><label for="propertyType">Property type</label><select id="propertyType" name="propertyType" required><option value="">Select property type</option><option>Home / villa</option><option>Apartment</option><option>Cottage</option><option>Boutique hotel</option><option>Unique stay</option><option>Mixed portfolio</option></select></div>
+              <div class="field"><label for="rooms">Capacity / rooms</label><input id="rooms" name="rooms" placeholder="e.g. 2 bedrooms / 4 guests"></div>
+              <div class="field"><label for="rates">Rate guidance</label><input id="rates" name="rates" placeholder="Per night or from price"></div>
+              <div class="field full"><label for="amenities">Amenities</label><textarea id="amenities" name="amenities" required placeholder="List important features such as Wi-Fi, parking, pool, kitchen, view, breakfast or anything else."></textarea></div>
+              <div class="field full"><label for="notes">Extra notes</label><textarea id="notes" name="notes" placeholder="Add anything else you want HIT KENYA to know."></textarea><div class="helper">Tip: after sending the WhatsApp message, you can share clear HD property photos directly in the chat.</div></div>
+            </div>
+            <div class="submit-row"><button class="btn" type="submit">Send registration via WhatsApp →</button><span id="formStatus" class="form-status" aria-live="polite"></span></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="foot-card"><h4>HIT KENYA</h4><p>Events. Experiences. Culture.</p><p>Discover entertainment, connect with creators and find opportunities across Kenya.</p></div>
+        <div class="foot-card"><h4>Quick links</h4><p><a href="index.html">Home</a><br><a href="partnerships.html">Partnerships</a><br><a href="about.html">About us</a><br><a href="contact.html">Contact</a></p></div>
+        <div class="foot-card"><h4>Contact</h4><p><a href="https://wa.me/254797068736?text=Hello%20HIT%20KENYA%2C%20I%20want%20to%20register%20an%20Airbnb%20or%20stay." target="_blank" rel="noopener noreferrer">WhatsApp us</a><br><a href="mailto:hitkenyaevents@gmail.com">hitkenyaevents@gmail.com</a><br>Nairobi, Kenya, Eastern Africa</p></div>
+      </div>
+      <div class="copyright"><span>© 2026 HIT KENYA. All rights reserved.</span><span>Airbnb & stays dealer registration</span></div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('stayForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const form=e.currentTarget;
+      if(!form.reportValidity()) return;
+      const f=new FormData(form);
+      const text=[
+        'Hello HIT KENYA, I want to register an Airbnb / stay.',
+        '',
+        'Full name: '+f.get('fullName'),
+        'Host / business name: '+f.get('businessName'),
+        'Phone / WhatsApp: '+f.get('phone'),
+        'Email: '+f.get('email'),
+        'Property location: '+f.get('location'),
+        'Property type: '+f.get('propertyType'),
+        'Capacity / rooms: '+(f.get('rooms')||'N/A'),
+        'Rate guidance: '+(f.get('rates')||'N/A'),
+        'Amenities: '+f.get('amenities'),
+        'Extra notes: '+(f.get('notes')||'N/A')
+      ].join('\n');
+      document.getElementById('formStatus').textContent='Opening WhatsApp...';
+      window.open('https://wa.me/254797068736?text='+encodeURIComponent(text),'_blank','noopener');
+      setTimeout(()=>document.getElementById('formStatus').textContent='WhatsApp opened. Please press Send to complete your request.',500);
+    });
+  </script>
+</body>
+</html>
