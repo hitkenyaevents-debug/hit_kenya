@@ -117,15 +117,19 @@
     @media (max-width: 1120px){.mini-grid{grid-template-columns:repeat(3,1fr)}.register{grid-template-columns:1fr}.register-aside{position:static}.footer-grid{grid-template-columns:1fr 1fr}}
     @media (max-width: 860px){.nav{flex-wrap:wrap}.nav-links{order:3;width:100%;justify-content:center}.two-col,.triple-grid,.footer-grid,.mini-grid,.form-grid{grid-template-columns:1fr 1fr}.hero-card,.hero-content{min-height:auto}.hero-content{padding:28px 22px}.cta-band{flex-direction:column;align-items:flex-start}.register{grid-template-columns:1fr}}
     @media (max-width: 620px){.two-col,.triple-grid,.footer-grid,.mini-grid,.form-grid{grid-template-columns:1fr}.nav{padding:12px 0}.nav-actions{width:100%;justify-content:flex-end}.hero{padding-top:18px}.hero-card{border-radius:24px}.hero-content{padding:22px 18px}.panel,.form-card,.register-aside,.mini-card,.info-card,.cta-band{border-radius:22px}.btn{width:100%}.btn.small{width:auto}.hero-actions{display:grid}.copyright{font-size:.82rem}}
-  </style>
+  
+/* Match the existing HIT KENYA homepage wordmark. */
+.brand{gap:12px;letter-spacing:0;flex-shrink:0}
+.brand-wordmark{display:inline-block;font-family:Montserrat,Inter,system-ui,sans-serif;font-size:1.35rem;font-weight:900;letter-spacing:.08em;line-height:.82;color:#fff;white-space:nowrap}
+.brand-wordmark>span{display:block;color:var(--gold);font-size:.52rem;letter-spacing:.31em;margin-top:6px}
+.brand .brand-section{display:block;border-left:1px solid rgba(232,163,23,.38);padding-left:12px;color:#d9dbe0;font-size:.65rem;line-height:1.35;letter-spacing:.1em;font-weight:800;max-width:135px}
+.brand:focus-visible{outline:2px solid var(--gold);outline-offset:6px;border-radius:3px}
+</style>
 </head>
 <body>
   <header class="topbar">
     <div class="container nav">
-      <a class="brand" href="index.html" aria-label="HIT KENYA home">
-        <span class="brand-mark">👑</span>
-        <span>HIT KENYA<small>Car Hire Dealers</small></span>
-      </a>
+      <a class="brand" href="index.html" aria-label="HIT KENYA home"><span class="brand-wordmark" aria-hidden="true">HIT<span>KENYA</span></span><small class="brand-section">Car Hire Dealers</small></a>
       <nav class="nav-links" aria-label="Primary">
         <a href="index.html">Home</a>
         <a href="index.html#events">Events</a>
