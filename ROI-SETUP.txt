@@ -1,0 +1,16 @@
+HIT KENYA — ROI calculator update
+Upload index.html, pricing.html, calculate-roi/index.html and assets/roi/ (keep directory structure). tests/ and this file are for development; optional to upload. This is a patch, not the complete repository. Do not delete other existing files.
+
+Brand tab: pricing.html#brand. Standalone: calculate-roi/ (GitHub Pages serves directory index). Existing pricing plans, currencies and assistant retained. ROI footer links added to homepage and pricing page; standalone includes same pricing footer.
+
+ASSUMPTIONS / APPROVAL REQUIRED
+- No Thspian or HIT KENYA backend configuration was supplied. This is a reference estimator, not a verified billing or performance model. User-provided sample default retained (negative ROI at sample FX). No manipulation of defaults.
+- Six unique tiers only. Excluded the conflicting extra Nano and Beginner cards until verified. USD floors inferred from provided KES amounts divided by 130.1; creation fee inferred as USD 50. Actual backend currency basis is unverified. Comfort/Strong are multiples of the minimum escrow, not promised performance or total incl fee.
+- 10% uplift applied to escrow. Optional budget is USD escrow before creation fee, with floor enforced. Sample per-creator reference fee of 25% is displayed but not separately charged: adding it would contradict the supplied total. Confirm exact fee treatment before using for quotes.
+- Host scenarios illustrative only: Monthly maximum 50% discount, Enterprise 100% eligible waiver applied to creation fee for illustration; actual eligible fees, eligibility, discount level and any additional fees require confirmation. Subscription prices not included; creator payouts and escrow floor not reduced. ROI reflects cost comparison, not revenue/profit.
+- Reach represents estimated views, not deduplicated people; platform selections don't multiply reach. Zero views gives unavailable implied CPM.
+- ExchangeRate-API latest daily USD rates; cached up to 24h before refresh, timestamp shown; stale cache if network fails, else sample 130.1 (date unknown). Attribution on both pages. No API key required. https://www.exchangerate-api.com/docs/free
+- Analytics hooks: window.HIT_ROI_EVENTS (in-memory, last 100 non-identifying events), custom event hitkenya:roi with event names roi_tier_selected, roi_calculator_used, roi_demo_clicked. Wire these to your consent-aware analytics backend if desired; no remote analytics added or transmitted by calculator. Local storage only for FX cache. No personal inputs transmitted to FX provider.
+- Book a Demo opens official HIT KENYA WhatsApp number. View pricing scrolls to cards (embedded) or opens Brand tab (standalone). No changes to other standalone pages in this patch.
+
+TEST: node tests/roi.test.cjs
