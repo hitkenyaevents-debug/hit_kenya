@@ -125,7 +125,7 @@
 .brand .brand-section{display:block;border-left:1px solid rgba(232,163,23,.38);padding-left:12px;color:#d9dbe0;font-size:.65rem;line-height:1.35;letter-spacing:.1em;font-weight:800;max-width:135px}
 .brand:focus-visible{outline:2px solid var(--gold);outline-offset:6px;border-radius:3px}
 </style>
-</head>
+<link rel="stylesheet" href="assets/localization/selectors.css"></head>
 <body>
   <header class="topbar">
     <div class="container nav">
@@ -142,7 +142,7 @@
         <a class="btn small" href="#dealer-form">Register now</a>
       </div>
     </div>
-  </header>
+  <div data-hk-localization aria-label="Market and currency preferences"></div></header>
 
   <main>
     <section class="hero">
@@ -344,5 +344,5 @@
       setTimeout(()=>document.getElementById('formStatus').textContent='WhatsApp opened. Please press Send to complete your request.',500);
     });
   </script>
-</body>
+<script src="assets/localization/core.js"></script><script src="assets/localization/selectors.js"></script></body>
 </html>

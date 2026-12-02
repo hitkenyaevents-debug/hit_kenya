@@ -1,0 +1,15 @@
+/* Pure localization helpers. USD-base rates; monetary amounts never change in source data. */
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.HitLocaleCore=api})(typeof globalThis==='object'?globalThis:this,function(){'use strict';
+const MARKETS={all:{name:'All Markets',flag:'🌐'},ke:{name:'Kenya',flag:'🇰🇪',currency:'KES'},ug:{name:'Uganda',flag:'🇺🇬',currency:'UGX'},rw:{name:'Rwanda',flag:'🇷🇼',currency:'RWF'}};
+const CURRENCIES={ALL:{name:'Native currency'},UGX:{name:'Uganda',locale:'en-UG',digits:0},KES:{name:'Kenya',locale:'en-KE',digits:2},RWF:{name:'Rwanda',locale:'en-RW',digits:0},USD:{name:'USA',locale:'en-US',digits:2}};
+const validMarket=v=>typeof v==='string'&&Object.hasOwn(MARKETS,v.toLowerCase())?v.toLowerCase():null;
+const validCurrency=v=>typeof v==='string'&&Object.hasOwn(CURRENCIES,v.toUpperCase())?v.toUpperCase():null;
+function resolve(query={},saved={},detected='ke'){const market=validMarket(query.market)||validMarket(saved.market)||validMarket(detected)||'ke';return {market,currency:validCurrency(query.currency)||(validMarket(query.market)&&!validCurrency(query.currency)&&MARKETS[market].currency)||validCurrency(saved.currency)||MARKETS[market].currency||'KES'}}
+function changeMarket(state,market){market=validMarket(market);return market?{market,currency:MARKETS[market].currency||state.currency}:state}
+function validRates(r){return !!r&&['KES','UGX','RWF','USD'].every(k=>Number.isFinite(r[k])&&r[k]>0)&&r.USD===1}
+function convert(amount,from,to,rates){if(!Number.isFinite(amount)||!validCurrency(from)||from==='ALL'||!validCurrency(to))return null; if(to==='ALL'||from===to)return amount;if(!validRates(rates))return null;return amount/rates[from]*rates[to]}
+function format(amount,currency){const c=CURRENCIES[currency];if(!c||currency==='ALL'||!Number.isFinite(amount))return '—';return new Intl.NumberFormat(c.locale,{style:'currency',currency,currencyDisplay:'code',minimumFractionDigits:c.digits,maximumFractionDigits:c.digits}).format(amount)}
+function matches(market,itemMarket){return market==='all'||!itemMarket||market===itemMarket}
+// Explicit currency prefixes only; retain source amounts when rates are unavailable.
+function localizeText(text,target,rates){return text.replace(/([+-]?)(KSh|KES|UGX|RWF|USD|US\$|\$)\s*(\d[\d,]*(?:\.\d+)?)(?:\s*([–—-])\s*(\d[\d,]*(?:\.\d+)?))?/gi,(raw,sign,token,first,dash,second)=>{const from=/^(ksh|kes)$/i.test(token)?'KES':/^(usd|us\$|\$)$/i.test(token)?'USD':token.toUpperCase();const display=target==='ALL'?from:target;const n=convert(Number(first.replace(/,/g,''))*(sign==='-'?-1:1),from,display,rates);if(n===null)return raw;let out=(sign==='+'?'+':'')+format(n,display);if(second){const end=convert(Number(second.replace(/,/g,'')),from,display,rates);if(end!==null)out+=' '+dash+' '+format(end,display)}return out})}
+return {MARKETS,CURRENCIES,validMarket,validCurrency,resolve,changeMarket,validRates,convert,format,matches,localizeText};});
