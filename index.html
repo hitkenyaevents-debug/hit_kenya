@@ -2440,7 +2440,7 @@ function goRoute(route){
     document.body.classList.add('route-view');
     document.querySelectorAll('.page-view').forEach(v=>v.classList.remove('active'));
     document.getElementById('page-marketplace')?.classList.add('active');
-    history.replaceState({route},'',location.pathname+'#'+route);
+    history.replaceState({route},'',location.pathname+location.search+'#'+route);
     requestAnimationFrame(()=>{const btn=[...document.querySelectorAll('.market-category')].find(b=>b.textContent.toLowerCase().includes(route==='cars'?'transport':route)); marketCategory(marketplaceCats[route],btn);});
     window.scrollTo({top:0,behavior:'smooth'});
     return;
@@ -2449,7 +2449,7 @@ function goRoute(route){
   document.querySelectorAll('.page-view').forEach(v=>v.classList.remove('active'));
   const id=HK_ROUTES[route]||HK_ROUTES.marketplace;
   const view=document.getElementById(id); if(view)view.classList.add('active');
-  history.replaceState({route},'',location.pathname+'#'+route);
+  history.replaceState({route},'',location.pathname+location.search+'#'+route);
   window.scrollTo({top:0,behavior:'smooth'});
 }
 function openHitArtists(){
@@ -2935,7 +2935,7 @@ function openFoundationEnquiry(topic){foundationMessage('Hello HIT KENYA Foundat
 </script>
 <script>document.querySelectorAll('#work .work-card').forEach(function(card){card.style.cursor='pointer';card.addEventListener('click',function(e){if(!e.target.closest('button,a,input,select,textarea'))card.querySelector('button')?.click();});});</script>
 
-<script src="assets/localization/core.js"></script><script src="assets/localization/selectors.js"></script></body></html></template>
+</body></html></template>
 <template id="hk-photo-portfolio-template"><!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet"><style>
 :root {--bg:#050506;--panel:#0b0c0f;--gold:#f3b71e;--gold-soft:#dfa022;--white:#fcfcfd;--muted:#babcc5;--line:rgba(243,183,30,.55)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.5}a{color:inherit;text-decoration:none}button{font:inherit}img{display:block;width:100%;object-fit:cover}.shell{width:min(100% - 44px,1440px);margin:0 auto}.gold{color:var(--gold)}.eyebrow{color:var(--gold);letter-spacing:.14em;text-transform:uppercase;font-size:.73rem;font-weight:900}.muted{color:var(--muted)}
@@ -3646,7 +3646,7 @@ window.addEventListener('load', function () {
   const kind = new URLSearchParams(window.location.search).get('partner');
   if ((kind === 'airbnb' || kind === 'car') && typeof window.openPartnerFlow === 'function') {
     window.openPartnerFlow(kind);
-    window.history.replaceState(null, '', window.location.pathname);
+    const url = new URL(window.location.href); url.searchParams.delete('partner'); window.history.replaceState(null, '', url.pathname + url.search + url.hash);
   }
 });
 </script>
@@ -3697,5 +3697,6 @@ header.addEventListener('click',e=>{if(e.target.closest('a[href]')&&!e.target.cl
 document.getElementById('hkNavQuote').addEventListener('click',()=>{const text='Hello HIT KENYA, I would like a pricing quotation.\nCountry: '+country.selectedOptions[0].textContent+'\nPreferred currency: '+currency.value+'\nService: '+document.getElementById('hkNavService').value;window.open('https://wa.me/254797068736?text='+encodeURIComponent(text),'_blank','noopener,noreferrer')});
 const destinations=[...header.querySelectorAll('.hk-nav-links a,.hk-nav-dropdown a')];document.getElementById('hkNavSearch').addEventListener('submit',e=>{e.preventDefault();const q=document.getElementById('hkNavQuery').value.trim().toLowerCase();if(!q)return;const alias={'event':'discover','events':'discover','tickets':'discover','news':'news & blogs','blogs':'news & blogs','pricing':'pricing','car hire':'car hire & stays','airbnb':'car hire & stays','creator':'creator hub','partnership':'brand partnership'};const target=destinations.find(a=>a.textContent.trim().toLowerCase()===(alias[q]||q))||destinations.find(a=>a.textContent.trim().toLowerCase().includes(q));if(q==='partnership'||q==='partnerships'){location.href='partnerships.html';return}if(target){if(target.dataset.hkAction)run(target.dataset.hkAction);else location.href=target.getAttribute('href');return}goHome();document.getElementById('siteSearchInput').value=q;openModal('searchModal');runSiteSearch()});
 })();
-</script></body>
+</script><script src="assets/localization/core.js"></script><script src="assets/localization/selectors.js"></script>
+</body>
 </html>

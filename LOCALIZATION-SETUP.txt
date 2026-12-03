@@ -16,3 +16,7 @@ URL query parameters override browser preferences; localStorage stores the two s
 
 TESTS
 `node --test tests/localization.test.cjs` verifies conversion, validation, formatting, market selection and query precedence using synthetic fixture rates. `node tests/roi.test.cjs` verifies the existing ROI calculation. Isolated Chromium selector tests used mocked FX and IP endpoints; live network/deployment and full-site navigation were blocked in this environment. Review full site before publishing. The source repository itself was not modified.
+
+CORRECTION — EMPTY HOMEPAGE TOOLBAR
+The previous installer inserted the script tags before the first closing body tag, which belonged to an inert embedded photo-page template in index.html. They never executed on the homepage. This revision places the scripts before the final (outer) body tag, retains market/currency query parameters when navigating internal routes, and repairs previously installed pages when the installer is rerun. Upload all files over the previous update, including assets/localization/; do not delete any other repository files.
+Verification: full homepage markup rendered in Chromium at 1366 and 390 pixels with shared localization scripts inlined for testing, simulated FX/IP responses, and external resources blocked. Both selectors opened, market filtering and All Markets restoration worked, currency selection and Escape worked, with no page errors. Normal browser navigation and live deployment remain unverified due to environment restrictions.
