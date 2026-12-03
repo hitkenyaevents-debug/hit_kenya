@@ -1,0 +1,8 @@
+HIT KENYA — Discover and Partners update
+Upload index.html, partners/ and assets/ to the existing repository root. Merge folders; do not delete other files. The new page is partners/index.html, served as /partners/ relative to the GitHub Pages project base. The existing partnerships.html (Brand Partnership) is not replaced.
+
+Base: latest HIT-KENYA-MARKET-CURRENCY-FIXED homepage. The localization assets included here are byte-identical to that release. Pricing, ROI, creator and dealer pages are not overwritten.
+
+Assumptions: the brief ended at 'Payments: a'. The payment concept, illustrative collaboration stories and enquiry CTA complete the page conservatively. No confirmed partner logo assets or approvals were supplied, so the WORKING WITH area is a pending-announcement notice. Add only authorized logos later. The hero is an existing illustrative event visual from the HIT KENYA site, not documentary proof of a partner event. The sample dashboard metrics are marked illustrative. Suppliers links to the existing vendor facilitation section because there is no dedicated supplier directory route. No actual payment integration or new authentication is provided. The partner page account links use the existing creator account prototype. The existing homepage links and pricing controls remain in place.
+
+Verification: isolated Chromium checks of both actual dropdown markups and shared menu script, desktop hover, arrow keys, Escape and focus restoration, plus mobile accordion/submenu. Full local URL navigation was blocked by the browser environment, so live deployment and destination pages were not end-to-end tested. External resources were excluded from the isolated checks. Keep the assets/discover/ folder intact.
