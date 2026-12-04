@@ -2,6 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<!-- HIT KENYA shared consent root (must precede optional scripts) -->
+<script src="./assets/consent/inventory.js"></script><script src="./assets/consent/core.js"></script><script src="./assets/legal/consent.js" data-root="./"></script>
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#050505">
 <meta name="description" content="HIT KENYA — Events, Experiences, Culture. Discover events, entertainment media, marketplace services, tickets and experiences.">
@@ -1237,7 +1240,7 @@ main > .hero:has(.hk-paused) .hero-media img,main > .hero .hk-paused .hk-motion 
 <style id="hk-official-social-styles">
 .hk-premium-footer .hk-social-directory{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:8px}.hk-social-category h5{font-size:.69rem;line-height:1.35;color:#ffc54b;margin:0 0 8px;font-weight:700}.hk-premium-footer .hk-social-category a{display:block;width:fit-content;max-width:100%;font-size:.76rem;color:#c7c8cc;line-height:1.4;padding:4px 0;overflow-wrap:anywhere;transition:color .18s}.hk-social-category a span{color:#ffc54b;font-size:.68rem}.hk-social-community{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.hk-premium-footer .hk-social-community a,.hk-service-social a{border:1px solid #594521;border-radius:7px;padding:7px 9px;color:#ffc54b;font-size:.75rem;text-decoration:none;transition:background .18s,color .18s;overflow-wrap:anywhere}.hk-premium-footer .hk-social-category a:hover{color:#ffc54b}.hk-premium-footer .hk-social-community a:hover,.hk-service-social a:hover{background:#ffc54b;color:#111}.hk-service-social{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:9px;padding:18px 16px;background:#0d0d0f;color:#ffc54b;border-top:1px solid #292621}.hk-service-social>span{font-size:.7rem;font-weight:800;letter-spacing:.06em}.hk-social-directory a:focus-visible,.hk-social-community a:focus-visible,.hk-service-social a:focus-visible{outline:2px solid #ffc54b;outline-offset:3px}@media(max-width:470px){.hk-premium-footer .hk-social-directory{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
 </style>
-<link rel="stylesheet" href="assets/legal/shared.css"><script defer src="assets/legal/consent.js" data-root="./" data-analytics="G-ELBKENXSKX"></script>
+<link rel="stylesheet" href="assets/legal/shared.css">
 
 <style id="hk-navigation-update">
 #hk-main-header{background:#09090b;border-bottom:1px solid #4b3a1d;backdrop-filter:none;z-index:1000;position:sticky;top:0}
@@ -3229,7 +3232,7 @@ form.addEventListener('submit',async e=>{
   function show(page){
     const tpl=document.getElementById(page==='brand'?'hk-photo-brand-template':page==='drone'?'hk-photo-drone-template':page==='booking'?'hk-photo-booking-template':page==='portfolio'?'hk-photo-portfolio-template':'hk-photo-front-template');
     if(view.style.display==='none'){before=document.body.style.overflow;}
-    frame.srcdoc=tpl.innerHTML;
+    frame.srcdoc=tpl.innerHTML;frame.addEventListener('load',()=>{try{const d=frame.contentDocument;if(!d||d.querySelector('[data-hk-parent-cookie]'))return;const b=d.createElement('button');b.type='button';b.textContent='Cookie settings';b.dataset.hkParentCookie='';b.style.cssText='position:fixed;bottom:12px;left:12px;z-index:99999;padding:12px;background:#1a1a1d;color:white;border:1px solid #a67b35;border-radius:10px;min-height:44px';b.onclick=()=>window.openCookiePreferences();d.body.append(b)}catch{}},{once:true});
     view.style.display='block';document.body.style.overflow='hidden';
   }
   function close(){view.style.display='none';frame.removeAttribute('srcdoc');document.body.style.overflow=before;}
@@ -3627,7 +3630,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!dlg.open)send('bac
     renderMarketing('hk-marketing-page-template');return false;
   };
   function renderMarketing(templateId){
-    frame.srcdoc=document.getElementById(templateId).innerHTML;
+    frame.srcdoc=document.getElementById(templateId).innerHTML;frame.addEventListener('load',()=>{try{const d=frame.contentDocument;if(!d||d.querySelector('[data-hk-parent-cookie]'))return;const b=d.createElement('button');b.type='button';b.textContent='Cookie settings';b.dataset.hkParentCookie='';b.style.cssText='position:fixed;bottom:12px;left:12px;z-index:99999;padding:12px;background:#1a1a1d;color:white;border:1px solid #a67b35;border-radius:10px;min-height:44px';b.onclick=()=>window.openCookiePreferences();d.body.append(b)}catch{}},{once:true});
     view.style.display='block';
     document.body.style.overflow='hidden';
   }

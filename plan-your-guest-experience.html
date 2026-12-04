@@ -1,7 +1,10 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<!-- HIT KENYA shared consent root (must precede optional scripts) -->
+<script src="./assets/consent/inventory.js"></script><script src="./assets/consent/core.js"></script><script src="./assets/legal/consent.js" data-root="./"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#08090b">
 <meta name="description" content="Plan your guest experience with HIT KENYA. Request ushers, hostesses, VIP reception, event registration, brand activation and hospitality staff.">
 <title>Plan Your Guest Experience | HIT KENYA</title>
@@ -72,7 +75,7 @@ dialog{width:min(680px,calc(100% - 28px));max-height:min(88vh,900px);overflow:au
 <label class="option"><input type="radio" name="uniform" value="Corporate Uniforms"><span>Corporate Uniforms</span></label>
 <label class="option"><input type="radio" name="uniform" value="Branded Outfits"><span>Branded Outfits</span></label>
 <label class="option"><input type="radio" name="uniform" value="Custom Event Outfits"><span>Custom Event Outfits</span></label>
-</div><div class="upload"><label for="uniformReference">＋ Add a uniform reference photo (optional)</label><input id="uniformReference" name="uniformReference" type="file" accept="image/jpeg,image/png,image/webp"><img id="uniformPreview" alt="Preview of your selected uniform reference"><p id="fileNote" class="hint">Preview only. The photo is not attached to WhatsApp; you can send it separately after opening the chat. Maximum 5 MB.</p></div></section>
+</div><div class="upload"><label for="uniformReference">＋ Add a uniform reference photo (optional)</label><input id="uniformReference" name="uniformReference" type="file" accept="image/jpeg,image/png,image/webp"><img id="uniformPreview" alt="Preview of your selected uniform reference" decoding="async"><p id="fileNote" class="hint">Preview only. The photo is not attached to WhatsApp; you can send it separately after opening the chat. Maximum 5 MB.</p></div></section>
 <section class="panel" id="working"><div class="panel-head"><span class="panel-icon">◷</span><div><h3><span class="num">06.</span> WORKING ARRANGEMENTS</h3><p>Share your event schedule.</p></div></div><div class="fields">
 <div class="field"><label for="reportTime">Staff Reporting Time</label><input id="reportTime" name="reportTime" type="time"></div>
 <div class="field"><label for="workDays">Number of Working Days <span class="req">*</span></label><input id="workDays" name="workDays" type="number" min="1" max="60" step="1" value="1" required></div>

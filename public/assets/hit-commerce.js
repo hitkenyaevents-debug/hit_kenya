@@ -82,24 +82,7 @@
   window.submitPartnerFlow=()=>{window.showNotice('partnerMessage','This is a preview. Your application has not been submitted yet.',false);};
 
 
-  function loadConsentedAnalytics(){
-    if(window.__HK_ANALYTICS_LOADED)return;
-    window.__HK_ANALYTICS_LOADED=true;
-    window.dataLayer=window.dataLayer||[];
-    window.gtag=function(){window.dataLayer.push(arguments)};
-    window.gtag('js',new Date());window.gtag('config','G-ELBKENXSKX',{anonymize_ip:true});
-    const scr=document.createElement('script');scr.async=true;scr.src='https://www.googletagmanager.com/gtag/js?id=G-ELBKENXSKX';document.head.appendChild(scr);
-  }
-  window.setHitAnalyticsConsent=accept=>{
-    try{localStorage.setItem('hk_analytics_consent',accept?'yes':'no')}catch{}
-    const bar=byId('hkCookieBanner');if(bar)bar.hidden=true;
-    if(accept)loadConsentedAnalytics();
-  };
-  function startConsent(){
-    let preference=null;try{preference=localStorage.getItem('hk_analytics_consent')}catch{}
-    if(preference==='yes')loadConsentedAnalytics();
-    else if(preference!=='no'&&byId('hkCookieBanner'))byId('hkCookieBanner').hidden=false;
-  }
+  function startConsent(){ /* Shared ConsentProvider controls all analytics. */ }
 
   async function boot(){
     const ids=['tshirt','hoodie','cap','crop','backpack','keychain'];

@@ -1,0 +1,17 @@
+Manual acceptance on staging over HTTPS:
+1. Open each nav destination, auth route, all three listing wizards and public
+   pages in a fresh browser. Exactly one banner; cookie settings in footer.
+2. With DevTools Network open, no Google Analytics requests before consent.
+3. Open preferences with Tab/Enter; verify focus stays in dialog; Esc restores
+   focus. All optional switches initially off. Test narrow mobile/desktop.
+4. Reject: banner disappears, routes remain usable, no optional analytics.
+   Change market and currency; no hk_locale_v2 cookie or localStorage record.
+5. Accept preferences only: change market; reload; selection is remembered.
+6. Accept analytics: one GA loader; withdraw; GA cookies removed and page reloads.
+   No subsequent GA network requests. Embedded third-party video unloads.
+7. Set a stale timestamp/version on BOTH cookie and mirror; reload; re-prompt.
+8. Check GPC/DNT first visit, cross-tab changes and logged-out browsing.
+9. Open a custom/native modal and internal iframe overlay; check settings link,
+   focus restoration and that wizard navigation and WhatsApp remain reachable.
+10. Deploy optional log endpoint and verify D1 rows, rate limits, CSRF/origin
+    checks, expiry and account-level consent integration before enabling sync.

@@ -1,0 +1,77 @@
+HIT KENYA | Cookie consent release | 4 December 2026
+
+INSTALLATION
+This patch is based on the available lightweight website archive and successive
+legal, contact, ROI, localisation, partners, features, authentication, global
+localisation and provider-listing updates. It contains edited HTML for 83
+available pages, not a complete website. Merge into your repository. Keep all
+existing images, assets, backend configuration and other files. If a page was
+edited independently since these source packages, merge its early consent
+loader and changes rather than replacing the newer file. Verification HTML
+for Google Search Console is intentionally not edited. Legacy public/ and
+CLICK-READY copies are included, not recommended as alternative deploy roots.
+
+STATIC ROOT LAYOUT
+Static GitHub Pages does not provide a common server template. Every document
+loads the same three scripts in its head; the UI is generated once per document,
+not repeated as HTML. The shared component also adds settings links to footers
+and existing modals. Internal iframe overlays use the parent preferences centre.
+For new pages add the same loader block, with correct relative paths, before
+optional scripts. Do not reintroduce the old consent script or demo banner.
+
+CONSENT API
+window.HitConsent.has('analytics'|'marketing'|'preferences'|'necessary')
+window.useConsent() returns a snapshot plus has() and register().
+window.openCookiePreferences() opens the dialog.
+window.addEventListener('hitkenya:consent-changed', handler)
+For new SDK integrations use HitConsent.register(category, start, stop), and
+implement a vendor-specific stop callback. For a gated iframe use data-hk-consent
+and data-src rather than src. For gated external scripts use type="text/plain"
+with data-hk-consent and data-src. Withdrawal of loaded optional scripts triggers
+reload; never use this pattern for an SDK without a reviewed teardown plan.
+Do not put analytics tags or tracking pixels directly in HTML or a tag manager.
+Only Google Analytics (the existing measurement ID) is configured. Embedded
+YouTube videos in Creator Opportunities require marketing permission. No other
+advertising vendor is enabled. Normal links, fonts, FX requests, and requested
+payment or contact services are not treated as advertising. Third-party cookies
+outside this origin cannot be deleted by our JavaScript.
+
+DATA AND RETENTION
+assets/consent/inventory.js drives the preference centre and Cookie Policy.
+Review inventory before launch, especially checkout/storage retention, future
+account cookies, vendor cookies and other third-party services. Consent version 2
+expires in 180 days; localStorage mirrors the first-party SameSite=Lax cookie
+(Secure on HTTPS). Existing legacy consent is intentionally not migrated. GPC and
+DNT start with optional settings off; users may make explicit choices. Market,
+currency and theme remain usable without persistent preference storage. Market
+and currency continue in the current URL, but are not remembered on later visits
+without permission. Requested shopping, saved-list and review storage is not
+used for tracking. No legal compliance certification is provided.
+
+OPTIONAL SERVER LOGGING
+functions/api/consent.js is a Cloudflare Pages Function reference endpoint.
+Apply migrations/consent.sql to a D1 database, bind CONSENT_DB and a rate-limiter
+binding CONSENT_LIMITER, deploy on HTTPS, and set inventory.js logEndpoint to
+'api/consent' for a same-origin root deployment (or the correct same-origin URL).
+The endpoint validates the request origin, record size, version and choices; no
+raw IP is written to the log. Edge rate limiting uses a transient IP key.
+Configure scheduled deletion after the approved retention period (suggested 12
+months), monitor failures, and add abuse controls and operational review before
+production. Logging is disabled by default, since GitHub Pages cannot execute it.
+Account-level sync and SSR require the authentication backend and server layout:
+POST the browser record to an authenticated account preference endpoint, validate
+session and CSRF, merge only after explicit browser consent and never silently
+turn on optional tracking on a new device. The local browser record remains
+primary. On SSR read the cookie and render consent state before optional scripts.
+These account and SSR services are not implemented or deployed by this patch.
+
+TESTING
+node tests/consent.test.cjs (16 assertions)
+83 HTML loader checks: one root consent script before optional scripts and all
+relative consent script paths resolve; no direct GA script tags remain in these
+HTML files. Isolated Chromium UI checks with mocked storage and intercepted GA
+insertion/reload (first visit, keyboard, rejection, preferences, acceptance,
+withdrawal). Full route navigation blocked by browser environment; live hosting,
+real tracking network, account sync, server endpoint, mobile wizard/chat layout
+across all pages, and complete accessibility audit remain unverified. Run the
+included manual acceptance checklist before release.
