@@ -1,0 +1,2995 @@
+[
+  {
+    "code": "AF",
+    "name": "Afghanistan",
+    "flagEmoji": "🇦🇫",
+    "callingCode": "+93",
+    "region": "Asia",
+    "defaultCurrency": "AFN",
+    "currencies": [
+      "AFN"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "AL",
+    "name": "Albania",
+    "flagEmoji": "🇦🇱",
+    "callingCode": "+355",
+    "region": "Europe",
+    "defaultCurrency": "ALL",
+    "currencies": [
+      "ALL"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "DZ",
+    "name": "Algeria",
+    "flagEmoji": "🇩🇿",
+    "callingCode": "+213",
+    "region": "Africa",
+    "defaultCurrency": "DZD",
+    "currencies": [
+      "DZD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "AS",
+    "name": "American Samoa",
+    "flagEmoji": "🇦🇸",
+    "callingCode": "+1684",
+    "region": "Oceania",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "USD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "AD",
+    "name": "Andorra",
+    "flagEmoji": "🇦🇩",
+    "callingCode": "+376",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "AO",
+    "name": "Angola",
+    "flagEmoji": "🇦🇴",
+    "callingCode": "+244",
+    "region": "Africa",
+    "defaultCurrency": "AOA",
+    "currencies": [
+      "AOA"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "AI",
+    "name": "Anguilla",
+    "flagEmoji": "🇦🇮",
+    "callingCode": "+1264",
+    "region": "Americas",
+    "defaultCurrency": "XCD",
+    "currencies": [
+      "XCD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "AQ",
+    "name": "Antarctica",
+    "flagEmoji": "🇦🇶",
+    "callingCode": "",
+    "region": "Antarctica",
+    "defaultCurrency": "USD",
+    "currencies": [],
+    "currencyFallback": true
+  },
+  {
+    "code": "AG",
+    "name": "Antigua & Barbuda",
+    "flagEmoji": "🇦🇬",
+    "callingCode": "+1268",
+    "region": "Americas",
+    "defaultCurrency": "XCD",
+    "currencies": [
+      "XCD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "AR",
+    "name": "Argentina",
+    "flagEmoji": "🇦🇷",
+    "callingCode": "+54",
+    "region": "Americas",
+    "defaultCurrency": "ARS",
+    "currencies": [
+      "ARS"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "AM",
+    "name": "Armenia",
+    "flagEmoji": "🇦🇲",
+    "callingCode": "+374",
+    "region": "Asia",
+    "defaultCurrency": "AMD",
+    "currencies": [
+      "AMD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "AW",
+    "name": "Aruba",
+    "flagEmoji": "🇦🇼",
+    "callingCode": "+297",
+    "region": "Americas",
+    "defaultCurrency": "AWG",
+    "currencies": [
+      "AWG"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "AU",
+    "name": "Australia",
+    "flagEmoji": "🇦🇺",
+    "callingCode": "+61",
+    "region": "Oceania",
+    "defaultCurrency": "AUD",
+    "currencies": [
+      "AUD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "AT",
+    "name": "Austria",
+    "flagEmoji": "🇦🇹",
+    "callingCode": "+43",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "AZ",
+    "name": "Azerbaijan",
+    "flagEmoji": "🇦🇿",
+    "callingCode": "+994",
+    "region": "Asia",
+    "defaultCurrency": "AZN",
+    "currencies": [
+      "AZN"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BS",
+    "name": "Bahamas",
+    "flagEmoji": "🇧🇸",
+    "callingCode": "+1242",
+    "region": "Americas",
+    "defaultCurrency": "BSD",
+    "currencies": [
+      "BSD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BH",
+    "name": "Bahrain",
+    "flagEmoji": "🇧🇭",
+    "callingCode": "+973",
+    "region": "Asia",
+    "defaultCurrency": "BHD",
+    "currencies": [
+      "BHD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BD",
+    "name": "Bangladesh",
+    "flagEmoji": "🇧🇩",
+    "callingCode": "+880",
+    "region": "Asia",
+    "defaultCurrency": "BDT",
+    "currencies": [
+      "BDT"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BB",
+    "name": "Barbados",
+    "flagEmoji": "🇧🇧",
+    "callingCode": "+1246",
+    "region": "Americas",
+    "defaultCurrency": "BBD",
+    "currencies": [
+      "BBD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BY",
+    "name": "Belarus",
+    "flagEmoji": "🇧🇾",
+    "callingCode": "+375",
+    "region": "Europe",
+    "defaultCurrency": "BYN",
+    "currencies": [
+      "BYN"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BE",
+    "name": "Belgium",
+    "flagEmoji": "🇧🇪",
+    "callingCode": "+32",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BZ",
+    "name": "Belize",
+    "flagEmoji": "🇧🇿",
+    "callingCode": "+501",
+    "region": "Americas",
+    "defaultCurrency": "BZD",
+    "currencies": [
+      "BZD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BJ",
+    "name": "Benin",
+    "flagEmoji": "🇧🇯",
+    "callingCode": "+229",
+    "region": "Africa",
+    "defaultCurrency": "XOF",
+    "currencies": [
+      "XOF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BM",
+    "name": "Bermuda",
+    "flagEmoji": "🇧🇲",
+    "callingCode": "+1441",
+    "region": "Americas",
+    "defaultCurrency": "BMD",
+    "currencies": [
+      "BMD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BT",
+    "name": "Bhutan",
+    "flagEmoji": "🇧🇹",
+    "callingCode": "+975",
+    "region": "Asia",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "INR",
+      "BTN"
+    ],
+    "currencyFallback": true
+  },
+  {
+    "code": "BO",
+    "name": "Bolivia",
+    "flagEmoji": "🇧🇴",
+    "callingCode": "+591",
+    "region": "Americas",
+    "defaultCurrency": "BOB",
+    "currencies": [
+      "BOB"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BA",
+    "name": "Bosnia & Herzegovina",
+    "flagEmoji": "🇧🇦",
+    "callingCode": "+387",
+    "region": "Europe",
+    "defaultCurrency": "BAM",
+    "currencies": [
+      "BAM"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BW",
+    "name": "Botswana",
+    "flagEmoji": "🇧🇼",
+    "callingCode": "+267",
+    "region": "Africa",
+    "defaultCurrency": "BWP",
+    "currencies": [
+      "BWP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BV",
+    "name": "Bouvet Island",
+    "flagEmoji": "🇧🇻",
+    "callingCode": "",
+    "region": "Antarctica",
+    "defaultCurrency": "NOK",
+    "currencies": [
+      "NOK"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BR",
+    "name": "Brazil",
+    "flagEmoji": "🇧🇷",
+    "callingCode": "+55",
+    "region": "Americas",
+    "defaultCurrency": "BRL",
+    "currencies": [
+      "BRL"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "IO",
+    "name": "British Indian Ocean Territory",
+    "flagEmoji": "🇮🇴",
+    "callingCode": "+246",
+    "region": "Africa",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "USD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "VG",
+    "name": "British Virgin Islands",
+    "flagEmoji": "🇻🇬",
+    "callingCode": "+1284",
+    "region": "Americas",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "USD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BN",
+    "name": "Brunei",
+    "flagEmoji": "🇧🇳",
+    "callingCode": "+673",
+    "region": "Asia",
+    "defaultCurrency": "BND",
+    "currencies": [
+      "BND"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BG",
+    "name": "Bulgaria",
+    "flagEmoji": "🇧🇬",
+    "callingCode": "+359",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BF",
+    "name": "Burkina Faso",
+    "flagEmoji": "🇧🇫",
+    "callingCode": "+226",
+    "region": "Africa",
+    "defaultCurrency": "XOF",
+    "currencies": [
+      "XOF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BI",
+    "name": "Burundi",
+    "flagEmoji": "🇧🇮",
+    "callingCode": "+257",
+    "region": "Africa",
+    "defaultCurrency": "BIF",
+    "currencies": [
+      "BIF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "KH",
+    "name": "Cambodia",
+    "flagEmoji": "🇰🇭",
+    "callingCode": "+855",
+    "region": "Asia",
+    "defaultCurrency": "KHR",
+    "currencies": [
+      "KHR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CM",
+    "name": "Cameroon",
+    "flagEmoji": "🇨🇲",
+    "callingCode": "+237",
+    "region": "Africa",
+    "defaultCurrency": "XAF",
+    "currencies": [
+      "XAF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CA",
+    "name": "Canada",
+    "flagEmoji": "🇨🇦",
+    "callingCode": "+1",
+    "region": "Americas",
+    "defaultCurrency": "CAD",
+    "currencies": [
+      "CAD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CV",
+    "name": "Cape Verde",
+    "flagEmoji": "🇨🇻",
+    "callingCode": "+238",
+    "region": "Africa",
+    "defaultCurrency": "CVE",
+    "currencies": [
+      "CVE"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BQ",
+    "name": "Caribbean Netherlands",
+    "flagEmoji": "🇧🇶",
+    "callingCode": "+599",
+    "region": "Americas",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "USD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "KY",
+    "name": "Cayman Islands",
+    "flagEmoji": "🇰🇾",
+    "callingCode": "+1345",
+    "region": "Americas",
+    "defaultCurrency": "KYD",
+    "currencies": [
+      "KYD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CF",
+    "name": "Central African Republic",
+    "flagEmoji": "🇨🇫",
+    "callingCode": "+236",
+    "region": "Africa",
+    "defaultCurrency": "XAF",
+    "currencies": [
+      "XAF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "TD",
+    "name": "Chad",
+    "flagEmoji": "🇹🇩",
+    "callingCode": "+235",
+    "region": "Africa",
+    "defaultCurrency": "XAF",
+    "currencies": [
+      "XAF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CL",
+    "name": "Chile",
+    "flagEmoji": "🇨🇱",
+    "callingCode": "+56",
+    "region": "Americas",
+    "defaultCurrency": "CLP",
+    "currencies": [
+      "CLP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CN",
+    "name": "China",
+    "flagEmoji": "🇨🇳",
+    "callingCode": "+86",
+    "region": "Asia",
+    "defaultCurrency": "CNY",
+    "currencies": [
+      "CNY"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CX",
+    "name": "Christmas Island",
+    "flagEmoji": "🇨🇽",
+    "callingCode": "+61",
+    "region": "Oceania",
+    "defaultCurrency": "AUD",
+    "currencies": [
+      "AUD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CC",
+    "name": "Cocos (Keeling) Islands",
+    "flagEmoji": "🇨🇨",
+    "callingCode": "+61",
+    "region": "Oceania",
+    "defaultCurrency": "AUD",
+    "currencies": [
+      "AUD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CO",
+    "name": "Colombia",
+    "flagEmoji": "🇨🇴",
+    "callingCode": "+57",
+    "region": "Americas",
+    "defaultCurrency": "COP",
+    "currencies": [
+      "COP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "KM",
+    "name": "Comoros",
+    "flagEmoji": "🇰🇲",
+    "callingCode": "+269",
+    "region": "Africa",
+    "defaultCurrency": "KMF",
+    "currencies": [
+      "KMF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CG",
+    "name": "Congo - Brazzaville",
+    "flagEmoji": "🇨🇬",
+    "callingCode": "+242",
+    "region": "Africa",
+    "defaultCurrency": "XAF",
+    "currencies": [
+      "XAF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CD",
+    "name": "Congo - Kinshasa",
+    "flagEmoji": "🇨🇩",
+    "callingCode": "+243",
+    "region": "Africa",
+    "defaultCurrency": "CDF",
+    "currencies": [
+      "CDF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CK",
+    "name": "Cook Islands",
+    "flagEmoji": "🇨🇰",
+    "callingCode": "+682",
+    "region": "Oceania",
+    "defaultCurrency": "NZD",
+    "currencies": [
+      "NZD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CR",
+    "name": "Costa Rica",
+    "flagEmoji": "🇨🇷",
+    "callingCode": "+506",
+    "region": "Americas",
+    "defaultCurrency": "CRC",
+    "currencies": [
+      "CRC"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "HR",
+    "name": "Croatia",
+    "flagEmoji": "🇭🇷",
+    "callingCode": "+385",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CU",
+    "name": "Cuba",
+    "flagEmoji": "🇨🇺",
+    "callingCode": "+53",
+    "region": "Americas",
+    "defaultCurrency": "CUP",
+    "currencies": [
+      "CUP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CW",
+    "name": "Curaçao",
+    "flagEmoji": "🇨🇼",
+    "callingCode": "+599",
+    "region": "Americas",
+    "defaultCurrency": "XCG",
+    "currencies": [
+      "XCG"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CY",
+    "name": "Cyprus",
+    "flagEmoji": "🇨🇾",
+    "callingCode": "+357",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CZ",
+    "name": "Czechia",
+    "flagEmoji": "🇨🇿",
+    "callingCode": "+420",
+    "region": "Europe",
+    "defaultCurrency": "CZK",
+    "currencies": [
+      "CZK"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CI",
+    "name": "Côte d’Ivoire",
+    "flagEmoji": "🇨🇮",
+    "callingCode": "+225",
+    "region": "Africa",
+    "defaultCurrency": "XOF",
+    "currencies": [
+      "XOF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "DK",
+    "name": "Denmark",
+    "flagEmoji": "🇩🇰",
+    "callingCode": "+45",
+    "region": "Europe",
+    "defaultCurrency": "DKK",
+    "currencies": [
+      "DKK"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "DJ",
+    "name": "Djibouti",
+    "flagEmoji": "🇩🇯",
+    "callingCode": "+253",
+    "region": "Africa",
+    "defaultCurrency": "DJF",
+    "currencies": [
+      "DJF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "DM",
+    "name": "Dominica",
+    "flagEmoji": "🇩🇲",
+    "callingCode": "+1767",
+    "region": "Americas",
+    "defaultCurrency": "XCD",
+    "currencies": [
+      "XCD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "DO",
+    "name": "Dominican Republic",
+    "flagEmoji": "🇩🇴",
+    "callingCode": "+1809",
+    "region": "Americas",
+    "defaultCurrency": "DOP",
+    "currencies": [
+      "DOP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "EC",
+    "name": "Ecuador",
+    "flagEmoji": "🇪🇨",
+    "callingCode": "+593",
+    "region": "Americas",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "USD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "EG",
+    "name": "Egypt",
+    "flagEmoji": "🇪🇬",
+    "callingCode": "+20",
+    "region": "Africa",
+    "defaultCurrency": "EGP",
+    "currencies": [
+      "EGP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SV",
+    "name": "El Salvador",
+    "flagEmoji": "🇸🇻",
+    "callingCode": "+503",
+    "region": "Americas",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "USD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GQ",
+    "name": "Equatorial Guinea",
+    "flagEmoji": "🇬🇶",
+    "callingCode": "+240",
+    "region": "Africa",
+    "defaultCurrency": "XAF",
+    "currencies": [
+      "XAF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "ER",
+    "name": "Eritrea",
+    "flagEmoji": "🇪🇷",
+    "callingCode": "+291",
+    "region": "Africa",
+    "defaultCurrency": "ERN",
+    "currencies": [
+      "ERN"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "EE",
+    "name": "Estonia",
+    "flagEmoji": "🇪🇪",
+    "callingCode": "+372",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SZ",
+    "name": "Eswatini",
+    "flagEmoji": "🇸🇿",
+    "callingCode": "+268",
+    "region": "Africa",
+    "defaultCurrency": "SZL",
+    "currencies": [
+      "SZL"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "ET",
+    "name": "Ethiopia",
+    "flagEmoji": "🇪🇹",
+    "callingCode": "+251",
+    "region": "Africa",
+    "defaultCurrency": "ETB",
+    "currencies": [
+      "ETB"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "FK",
+    "name": "Falkland Islands",
+    "flagEmoji": "🇫🇰",
+    "callingCode": "+500",
+    "region": "Americas",
+    "defaultCurrency": "FKP",
+    "currencies": [
+      "FKP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "FO",
+    "name": "Faroe Islands",
+    "flagEmoji": "🇫🇴",
+    "callingCode": "+298",
+    "region": "Europe",
+    "defaultCurrency": "DKK",
+    "currencies": [
+      "DKK"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "FJ",
+    "name": "Fiji",
+    "flagEmoji": "🇫🇯",
+    "callingCode": "+679",
+    "region": "Oceania",
+    "defaultCurrency": "FJD",
+    "currencies": [
+      "FJD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "FI",
+    "name": "Finland",
+    "flagEmoji": "🇫🇮",
+    "callingCode": "+358",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "FR",
+    "name": "France",
+    "flagEmoji": "🇫🇷",
+    "callingCode": "+33",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GF",
+    "name": "French Guiana",
+    "flagEmoji": "🇬🇫",
+    "callingCode": "+594",
+    "region": "Americas",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "PF",
+    "name": "French Polynesia",
+    "flagEmoji": "🇵🇫",
+    "callingCode": "+689",
+    "region": "Oceania",
+    "defaultCurrency": "XPF",
+    "currencies": [
+      "XPF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "TF",
+    "name": "French Southern Territories",
+    "flagEmoji": "🇹🇫",
+    "callingCode": "+262",
+    "region": "Antarctica",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GA",
+    "name": "Gabon",
+    "flagEmoji": "🇬🇦",
+    "callingCode": "+241",
+    "region": "Africa",
+    "defaultCurrency": "XAF",
+    "currencies": [
+      "XAF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GM",
+    "name": "Gambia",
+    "flagEmoji": "🇬🇲",
+    "callingCode": "+220",
+    "region": "Africa",
+    "defaultCurrency": "GMD",
+    "currencies": [
+      "GMD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GE",
+    "name": "Georgia",
+    "flagEmoji": "🇬🇪",
+    "callingCode": "+995",
+    "region": "Asia",
+    "defaultCurrency": "GEL",
+    "currencies": [
+      "GEL"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "DE",
+    "name": "Germany",
+    "flagEmoji": "🇩🇪",
+    "callingCode": "+49",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GH",
+    "name": "Ghana",
+    "flagEmoji": "🇬🇭",
+    "callingCode": "+233",
+    "region": "Africa",
+    "defaultCurrency": "GHS",
+    "currencies": [
+      "GHS"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GI",
+    "name": "Gibraltar",
+    "flagEmoji": "🇬🇮",
+    "callingCode": "+350",
+    "region": "Europe",
+    "defaultCurrency": "GIP",
+    "currencies": [
+      "GIP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GR",
+    "name": "Greece",
+    "flagEmoji": "🇬🇷",
+    "callingCode": "+30",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GL",
+    "name": "Greenland",
+    "flagEmoji": "🇬🇱",
+    "callingCode": "+299",
+    "region": "Americas",
+    "defaultCurrency": "DKK",
+    "currencies": [
+      "DKK"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GD",
+    "name": "Grenada",
+    "flagEmoji": "🇬🇩",
+    "callingCode": "+1473",
+    "region": "Americas",
+    "defaultCurrency": "XCD",
+    "currencies": [
+      "XCD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GP",
+    "name": "Guadeloupe",
+    "flagEmoji": "🇬🇵",
+    "callingCode": "+590",
+    "region": "Americas",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GU",
+    "name": "Guam",
+    "flagEmoji": "🇬🇺",
+    "callingCode": "+1671",
+    "region": "Oceania",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "USD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GT",
+    "name": "Guatemala",
+    "flagEmoji": "🇬🇹",
+    "callingCode": "+502",
+    "region": "Americas",
+    "defaultCurrency": "GTQ",
+    "currencies": [
+      "GTQ"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GG",
+    "name": "Guernsey",
+    "flagEmoji": "🇬🇬",
+    "callingCode": "+44",
+    "region": "Europe",
+    "defaultCurrency": "GBP",
+    "currencies": [
+      "GBP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GN",
+    "name": "Guinea",
+    "flagEmoji": "🇬🇳",
+    "callingCode": "+224",
+    "region": "Africa",
+    "defaultCurrency": "GNF",
+    "currencies": [
+      "GNF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GW",
+    "name": "Guinea-Bissau",
+    "flagEmoji": "🇬🇼",
+    "callingCode": "+245",
+    "region": "Africa",
+    "defaultCurrency": "XOF",
+    "currencies": [
+      "XOF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GY",
+    "name": "Guyana",
+    "flagEmoji": "🇬🇾",
+    "callingCode": "+592",
+    "region": "Americas",
+    "defaultCurrency": "GYD",
+    "currencies": [
+      "GYD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "HT",
+    "name": "Haiti",
+    "flagEmoji": "🇭🇹",
+    "callingCode": "+509",
+    "region": "Americas",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "HTG",
+      "USD"
+    ],
+    "currencyFallback": true
+  },
+  {
+    "code": "HM",
+    "name": "Heard & McDonald Islands",
+    "flagEmoji": "🇭🇲",
+    "callingCode": "",
+    "region": "Antarctica",
+    "defaultCurrency": "AUD",
+    "currencies": [
+      "AUD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "HN",
+    "name": "Honduras",
+    "flagEmoji": "🇭🇳",
+    "callingCode": "+504",
+    "region": "Americas",
+    "defaultCurrency": "HNL",
+    "currencies": [
+      "HNL"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "HK",
+    "name": "Hong Kong SAR China",
+    "flagEmoji": "🇭🇰",
+    "callingCode": "+852",
+    "region": "Asia",
+    "defaultCurrency": "HKD",
+    "currencies": [
+      "HKD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "HU",
+    "name": "Hungary",
+    "flagEmoji": "🇭🇺",
+    "callingCode": "+36",
+    "region": "Europe",
+    "defaultCurrency": "HUF",
+    "currencies": [
+      "HUF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "IS",
+    "name": "Iceland",
+    "flagEmoji": "🇮🇸",
+    "callingCode": "+354",
+    "region": "Europe",
+    "defaultCurrency": "ISK",
+    "currencies": [
+      "ISK"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "IN",
+    "name": "India",
+    "flagEmoji": "🇮🇳",
+    "callingCode": "+91",
+    "region": "Asia",
+    "defaultCurrency": "INR",
+    "currencies": [
+      "INR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "ID",
+    "name": "Indonesia",
+    "flagEmoji": "🇮🇩",
+    "callingCode": "+62",
+    "region": "Asia",
+    "defaultCurrency": "IDR",
+    "currencies": [
+      "IDR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "IR",
+    "name": "Iran",
+    "flagEmoji": "🇮🇷",
+    "callingCode": "+98",
+    "region": "Asia",
+    "defaultCurrency": "IRR",
+    "currencies": [
+      "IRR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "IQ",
+    "name": "Iraq",
+    "flagEmoji": "🇮🇶",
+    "callingCode": "+964",
+    "region": "Asia",
+    "defaultCurrency": "IQD",
+    "currencies": [
+      "IQD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "IE",
+    "name": "Ireland",
+    "flagEmoji": "🇮🇪",
+    "callingCode": "+353",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "IM",
+    "name": "Isle of Man",
+    "flagEmoji": "🇮🇲",
+    "callingCode": "+44",
+    "region": "Europe",
+    "defaultCurrency": "GBP",
+    "currencies": [
+      "GBP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "IL",
+    "name": "Israel",
+    "flagEmoji": "🇮🇱",
+    "callingCode": "+972",
+    "region": "Asia",
+    "defaultCurrency": "ILS",
+    "currencies": [
+      "ILS"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "IT",
+    "name": "Italy",
+    "flagEmoji": "🇮🇹",
+    "callingCode": "+39",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "JM",
+    "name": "Jamaica",
+    "flagEmoji": "🇯🇲",
+    "callingCode": "+1876",
+    "region": "Americas",
+    "defaultCurrency": "JMD",
+    "currencies": [
+      "JMD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "JP",
+    "name": "Japan",
+    "flagEmoji": "🇯🇵",
+    "callingCode": "+81",
+    "region": "Asia",
+    "defaultCurrency": "JPY",
+    "currencies": [
+      "JPY"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "JE",
+    "name": "Jersey",
+    "flagEmoji": "🇯🇪",
+    "callingCode": "+44",
+    "region": "Europe",
+    "defaultCurrency": "GBP",
+    "currencies": [
+      "GBP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "JO",
+    "name": "Jordan",
+    "flagEmoji": "🇯🇴",
+    "callingCode": "+962",
+    "region": "Asia",
+    "defaultCurrency": "JOD",
+    "currencies": [
+      "JOD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "flagEmoji": "🇰🇿",
+    "callingCode": "+76",
+    "region": "Asia",
+    "defaultCurrency": "KZT",
+    "currencies": [
+      "KZT"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "KE",
+    "name": "Kenya",
+    "flagEmoji": "🇰🇪",
+    "callingCode": "+254",
+    "region": "Africa",
+    "defaultCurrency": "KES",
+    "currencies": [
+      "KES"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "KI",
+    "name": "Kiribati",
+    "flagEmoji": "🇰🇮",
+    "callingCode": "+686",
+    "region": "Oceania",
+    "defaultCurrency": "AUD",
+    "currencies": [
+      "AUD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "KW",
+    "name": "Kuwait",
+    "flagEmoji": "🇰🇼",
+    "callingCode": "+965",
+    "region": "Asia",
+    "defaultCurrency": "KWD",
+    "currencies": [
+      "KWD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "KG",
+    "name": "Kyrgyzstan",
+    "flagEmoji": "🇰🇬",
+    "callingCode": "+996",
+    "region": "Asia",
+    "defaultCurrency": "KGS",
+    "currencies": [
+      "KGS"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "LA",
+    "name": "Laos",
+    "flagEmoji": "🇱🇦",
+    "callingCode": "+856",
+    "region": "Asia",
+    "defaultCurrency": "LAK",
+    "currencies": [
+      "LAK"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "LV",
+    "name": "Latvia",
+    "flagEmoji": "🇱🇻",
+    "callingCode": "+371",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "LB",
+    "name": "Lebanon",
+    "flagEmoji": "🇱🇧",
+    "callingCode": "+961",
+    "region": "Asia",
+    "defaultCurrency": "LBP",
+    "currencies": [
+      "LBP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "LS",
+    "name": "Lesotho",
+    "flagEmoji": "🇱🇸",
+    "callingCode": "+266",
+    "region": "Africa",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "ZAR",
+      "LSL"
+    ],
+    "currencyFallback": true
+  },
+  {
+    "code": "LR",
+    "name": "Liberia",
+    "flagEmoji": "🇱🇷",
+    "callingCode": "+231",
+    "region": "Africa",
+    "defaultCurrency": "LRD",
+    "currencies": [
+      "LRD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "LY",
+    "name": "Libya",
+    "flagEmoji": "🇱🇾",
+    "callingCode": "+218",
+    "region": "Africa",
+    "defaultCurrency": "LYD",
+    "currencies": [
+      "LYD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "LI",
+    "name": "Liechtenstein",
+    "flagEmoji": "🇱🇮",
+    "callingCode": "+423",
+    "region": "Europe",
+    "defaultCurrency": "CHF",
+    "currencies": [
+      "CHF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "LT",
+    "name": "Lithuania",
+    "flagEmoji": "🇱🇹",
+    "callingCode": "+370",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "LU",
+    "name": "Luxembourg",
+    "flagEmoji": "🇱🇺",
+    "callingCode": "+352",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MO",
+    "name": "Macao SAR China",
+    "flagEmoji": "🇲🇴",
+    "callingCode": "+853",
+    "region": "Asia",
+    "defaultCurrency": "MOP",
+    "currencies": [
+      "MOP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MG",
+    "name": "Madagascar",
+    "flagEmoji": "🇲🇬",
+    "callingCode": "+261",
+    "region": "Africa",
+    "defaultCurrency": "MGA",
+    "currencies": [
+      "MGA"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MW",
+    "name": "Malawi",
+    "flagEmoji": "🇲🇼",
+    "callingCode": "+265",
+    "region": "Africa",
+    "defaultCurrency": "MWK",
+    "currencies": [
+      "MWK"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MY",
+    "name": "Malaysia",
+    "flagEmoji": "🇲🇾",
+    "callingCode": "+60",
+    "region": "Asia",
+    "defaultCurrency": "MYR",
+    "currencies": [
+      "MYR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MV",
+    "name": "Maldives",
+    "flagEmoji": "🇲🇻",
+    "callingCode": "+960",
+    "region": "Asia",
+    "defaultCurrency": "MVR",
+    "currencies": [
+      "MVR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "ML",
+    "name": "Mali",
+    "flagEmoji": "🇲🇱",
+    "callingCode": "+223",
+    "region": "Africa",
+    "defaultCurrency": "XOF",
+    "currencies": [
+      "XOF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MT",
+    "name": "Malta",
+    "flagEmoji": "🇲🇹",
+    "callingCode": "+356",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MH",
+    "name": "Marshall Islands",
+    "flagEmoji": "🇲🇭",
+    "callingCode": "+692",
+    "region": "Oceania",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "USD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MQ",
+    "name": "Martinique",
+    "flagEmoji": "🇲🇶",
+    "callingCode": "+596",
+    "region": "Americas",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MR",
+    "name": "Mauritania",
+    "flagEmoji": "🇲🇷",
+    "callingCode": "+222",
+    "region": "Africa",
+    "defaultCurrency": "MRU",
+    "currencies": [
+      "MRU"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MU",
+    "name": "Mauritius",
+    "flagEmoji": "🇲🇺",
+    "callingCode": "+230",
+    "region": "Africa",
+    "defaultCurrency": "MUR",
+    "currencies": [
+      "MUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "YT",
+    "name": "Mayotte",
+    "flagEmoji": "🇾🇹",
+    "callingCode": "+262",
+    "region": "Africa",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MX",
+    "name": "Mexico",
+    "flagEmoji": "🇲🇽",
+    "callingCode": "+52",
+    "region": "Americas",
+    "defaultCurrency": "MXN",
+    "currencies": [
+      "MXN"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "FM",
+    "name": "Micronesia",
+    "flagEmoji": "🇫🇲",
+    "callingCode": "+691",
+    "region": "Oceania",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "USD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MD",
+    "name": "Moldova",
+    "flagEmoji": "🇲🇩",
+    "callingCode": "+373",
+    "region": "Europe",
+    "defaultCurrency": "MDL",
+    "currencies": [
+      "MDL"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MC",
+    "name": "Monaco",
+    "flagEmoji": "🇲🇨",
+    "callingCode": "+377",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MN",
+    "name": "Mongolia",
+    "flagEmoji": "🇲🇳",
+    "callingCode": "+976",
+    "region": "Asia",
+    "defaultCurrency": "MNT",
+    "currencies": [
+      "MNT"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "ME",
+    "name": "Montenegro",
+    "flagEmoji": "🇲🇪",
+    "callingCode": "+382",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MS",
+    "name": "Montserrat",
+    "flagEmoji": "🇲🇸",
+    "callingCode": "+1664",
+    "region": "Americas",
+    "defaultCurrency": "XCD",
+    "currencies": [
+      "XCD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MA",
+    "name": "Morocco",
+    "flagEmoji": "🇲🇦",
+    "callingCode": "+212",
+    "region": "Africa",
+    "defaultCurrency": "MAD",
+    "currencies": [
+      "MAD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MZ",
+    "name": "Mozambique",
+    "flagEmoji": "🇲🇿",
+    "callingCode": "+258",
+    "region": "Africa",
+    "defaultCurrency": "MZN",
+    "currencies": [
+      "MZN"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MM",
+    "name": "Myanmar (Burma)",
+    "flagEmoji": "🇲🇲",
+    "callingCode": "+95",
+    "region": "Asia",
+    "defaultCurrency": "MMK",
+    "currencies": [
+      "MMK"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "NA",
+    "name": "Namibia",
+    "flagEmoji": "🇳🇦",
+    "callingCode": "+264",
+    "region": "Africa",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "ZAR",
+      "NAD"
+    ],
+    "currencyFallback": true
+  },
+  {
+    "code": "NR",
+    "name": "Nauru",
+    "flagEmoji": "🇳🇷",
+    "callingCode": "+674",
+    "region": "Oceania",
+    "defaultCurrency": "AUD",
+    "currencies": [
+      "AUD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "NP",
+    "name": "Nepal",
+    "flagEmoji": "🇳🇵",
+    "callingCode": "+977",
+    "region": "Asia",
+    "defaultCurrency": "NPR",
+    "currencies": [
+      "NPR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "NL",
+    "name": "Netherlands",
+    "flagEmoji": "🇳🇱",
+    "callingCode": "+31",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "NC",
+    "name": "New Caledonia",
+    "flagEmoji": "🇳🇨",
+    "callingCode": "+687",
+    "region": "Oceania",
+    "defaultCurrency": "XPF",
+    "currencies": [
+      "XPF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "NZ",
+    "name": "New Zealand",
+    "flagEmoji": "🇳🇿",
+    "callingCode": "+64",
+    "region": "Oceania",
+    "defaultCurrency": "NZD",
+    "currencies": [
+      "NZD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "NI",
+    "name": "Nicaragua",
+    "flagEmoji": "🇳🇮",
+    "callingCode": "+505",
+    "region": "Americas",
+    "defaultCurrency": "NIO",
+    "currencies": [
+      "NIO"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "NE",
+    "name": "Niger",
+    "flagEmoji": "🇳🇪",
+    "callingCode": "+227",
+    "region": "Africa",
+    "defaultCurrency": "XOF",
+    "currencies": [
+      "XOF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "NG",
+    "name": "Nigeria",
+    "flagEmoji": "🇳🇬",
+    "callingCode": "+234",
+    "region": "Africa",
+    "defaultCurrency": "NGN",
+    "currencies": [
+      "NGN"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "NU",
+    "name": "Niue",
+    "flagEmoji": "🇳🇺",
+    "callingCode": "+683",
+    "region": "Oceania",
+    "defaultCurrency": "NZD",
+    "currencies": [
+      "NZD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "NF",
+    "name": "Norfolk Island",
+    "flagEmoji": "🇳🇫",
+    "callingCode": "+672",
+    "region": "Oceania",
+    "defaultCurrency": "AUD",
+    "currencies": [
+      "AUD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "KP",
+    "name": "North Korea",
+    "flagEmoji": "🇰🇵",
+    "callingCode": "+850",
+    "region": "Asia",
+    "defaultCurrency": "KPW",
+    "currencies": [
+      "KPW"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MK",
+    "name": "North Macedonia",
+    "flagEmoji": "🇲🇰",
+    "callingCode": "+389",
+    "region": "Europe",
+    "defaultCurrency": "MKD",
+    "currencies": [
+      "MKD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MP",
+    "name": "Northern Mariana Islands",
+    "flagEmoji": "🇲🇵",
+    "callingCode": "+1670",
+    "region": "Oceania",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "USD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "NO",
+    "name": "Norway",
+    "flagEmoji": "🇳🇴",
+    "callingCode": "+47",
+    "region": "Europe",
+    "defaultCurrency": "NOK",
+    "currencies": [
+      "NOK"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "OM",
+    "name": "Oman",
+    "flagEmoji": "🇴🇲",
+    "callingCode": "+968",
+    "region": "Asia",
+    "defaultCurrency": "OMR",
+    "currencies": [
+      "OMR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "PK",
+    "name": "Pakistan",
+    "flagEmoji": "🇵🇰",
+    "callingCode": "+92",
+    "region": "Asia",
+    "defaultCurrency": "PKR",
+    "currencies": [
+      "PKR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "PW",
+    "name": "Palau",
+    "flagEmoji": "🇵🇼",
+    "callingCode": "+680",
+    "region": "Oceania",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "USD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "PS",
+    "name": "Palestinian Territories",
+    "flagEmoji": "🇵🇸",
+    "callingCode": "+970",
+    "region": "Asia",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "ILS",
+      "JOD"
+    ],
+    "currencyFallback": true
+  },
+  {
+    "code": "PA",
+    "name": "Panama",
+    "flagEmoji": "🇵🇦",
+    "callingCode": "+507",
+    "region": "Americas",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "PAB",
+      "USD"
+    ],
+    "currencyFallback": true
+  },
+  {
+    "code": "PG",
+    "name": "Papua New Guinea",
+    "flagEmoji": "🇵🇬",
+    "callingCode": "+675",
+    "region": "Oceania",
+    "defaultCurrency": "PGK",
+    "currencies": [
+      "PGK"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "PY",
+    "name": "Paraguay",
+    "flagEmoji": "🇵🇾",
+    "callingCode": "+595",
+    "region": "Americas",
+    "defaultCurrency": "PYG",
+    "currencies": [
+      "PYG"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "PE",
+    "name": "Peru",
+    "flagEmoji": "🇵🇪",
+    "callingCode": "+51",
+    "region": "Americas",
+    "defaultCurrency": "PEN",
+    "currencies": [
+      "PEN"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "PH",
+    "name": "Philippines",
+    "flagEmoji": "🇵🇭",
+    "callingCode": "+63",
+    "region": "Asia",
+    "defaultCurrency": "PHP",
+    "currencies": [
+      "PHP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "PN",
+    "name": "Pitcairn Islands",
+    "flagEmoji": "🇵🇳",
+    "callingCode": "+64",
+    "region": "Oceania",
+    "defaultCurrency": "NZD",
+    "currencies": [
+      "NZD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "PL",
+    "name": "Poland",
+    "flagEmoji": "🇵🇱",
+    "callingCode": "+48",
+    "region": "Europe",
+    "defaultCurrency": "PLN",
+    "currencies": [
+      "PLN"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "PT",
+    "name": "Portugal",
+    "flagEmoji": "🇵🇹",
+    "callingCode": "+351",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "PR",
+    "name": "Puerto Rico",
+    "flagEmoji": "🇵🇷",
+    "callingCode": "+1787",
+    "region": "Americas",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "USD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "QA",
+    "name": "Qatar",
+    "flagEmoji": "🇶🇦",
+    "callingCode": "+974",
+    "region": "Asia",
+    "defaultCurrency": "QAR",
+    "currencies": [
+      "QAR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "RO",
+    "name": "Romania",
+    "flagEmoji": "🇷🇴",
+    "callingCode": "+40",
+    "region": "Europe",
+    "defaultCurrency": "RON",
+    "currencies": [
+      "RON"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "RU",
+    "name": "Russia",
+    "flagEmoji": "🇷🇺",
+    "callingCode": "+7",
+    "region": "Europe",
+    "defaultCurrency": "RUB",
+    "currencies": [
+      "RUB"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "RW",
+    "name": "Rwanda",
+    "flagEmoji": "🇷🇼",
+    "callingCode": "+250",
+    "region": "Africa",
+    "defaultCurrency": "RWF",
+    "currencies": [
+      "RWF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "RE",
+    "name": "Réunion",
+    "flagEmoji": "🇷🇪",
+    "callingCode": "+262",
+    "region": "Africa",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "WS",
+    "name": "Samoa",
+    "flagEmoji": "🇼🇸",
+    "callingCode": "+685",
+    "region": "Oceania",
+    "defaultCurrency": "WST",
+    "currencies": [
+      "WST"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SM",
+    "name": "San Marino",
+    "flagEmoji": "🇸🇲",
+    "callingCode": "+378",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "flagEmoji": "🇸🇦",
+    "callingCode": "+966",
+    "region": "Asia",
+    "defaultCurrency": "SAR",
+    "currencies": [
+      "SAR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SN",
+    "name": "Senegal",
+    "flagEmoji": "🇸🇳",
+    "callingCode": "+221",
+    "region": "Africa",
+    "defaultCurrency": "XOF",
+    "currencies": [
+      "XOF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "RS",
+    "name": "Serbia",
+    "flagEmoji": "🇷🇸",
+    "callingCode": "+381",
+    "region": "Europe",
+    "defaultCurrency": "RSD",
+    "currencies": [
+      "RSD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SC",
+    "name": "Seychelles",
+    "flagEmoji": "🇸🇨",
+    "callingCode": "+248",
+    "region": "Africa",
+    "defaultCurrency": "SCR",
+    "currencies": [
+      "SCR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SL",
+    "name": "Sierra Leone",
+    "flagEmoji": "🇸🇱",
+    "callingCode": "+232",
+    "region": "Africa",
+    "defaultCurrency": "SLE",
+    "currencies": [
+      "SLE"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SG",
+    "name": "Singapore",
+    "flagEmoji": "🇸🇬",
+    "callingCode": "+65",
+    "region": "Asia",
+    "defaultCurrency": "SGD",
+    "currencies": [
+      "SGD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SX",
+    "name": "Sint Maarten",
+    "flagEmoji": "🇸🇽",
+    "callingCode": "+1721",
+    "region": "Americas",
+    "defaultCurrency": "XCG",
+    "currencies": [
+      "XCG"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SK",
+    "name": "Slovakia",
+    "flagEmoji": "🇸🇰",
+    "callingCode": "+421",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SI",
+    "name": "Slovenia",
+    "flagEmoji": "🇸🇮",
+    "callingCode": "+386",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SB",
+    "name": "Solomon Islands",
+    "flagEmoji": "🇸🇧",
+    "callingCode": "+677",
+    "region": "Oceania",
+    "defaultCurrency": "SBD",
+    "currencies": [
+      "SBD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SO",
+    "name": "Somalia",
+    "flagEmoji": "🇸🇴",
+    "callingCode": "+252",
+    "region": "Africa",
+    "defaultCurrency": "SOS",
+    "currencies": [
+      "SOS"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "ZA",
+    "name": "South Africa",
+    "flagEmoji": "🇿🇦",
+    "callingCode": "+27",
+    "region": "Africa",
+    "defaultCurrency": "ZAR",
+    "currencies": [
+      "ZAR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GS",
+    "name": "South Georgia & South Sandwich Islands",
+    "flagEmoji": "🇬🇸",
+    "callingCode": "+500",
+    "region": "Americas",
+    "defaultCurrency": "GBP",
+    "currencies": [
+      "GBP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "KR",
+    "name": "South Korea",
+    "flagEmoji": "🇰🇷",
+    "callingCode": "+82",
+    "region": "Asia",
+    "defaultCurrency": "KRW",
+    "currencies": [
+      "KRW"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SS",
+    "name": "South Sudan",
+    "flagEmoji": "🇸🇸",
+    "callingCode": "+211",
+    "region": "Africa",
+    "defaultCurrency": "SSP",
+    "currencies": [
+      "SSP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "ES",
+    "name": "Spain",
+    "flagEmoji": "🇪🇸",
+    "callingCode": "+34",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "LK",
+    "name": "Sri Lanka",
+    "flagEmoji": "🇱🇰",
+    "callingCode": "+94",
+    "region": "Asia",
+    "defaultCurrency": "LKR",
+    "currencies": [
+      "LKR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "BL",
+    "name": "St. Barthélemy",
+    "flagEmoji": "🇧🇱",
+    "callingCode": "+590",
+    "region": "Americas",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SH",
+    "name": "St. Helena",
+    "flagEmoji": "🇸🇭",
+    "callingCode": "+290",
+    "region": "Africa",
+    "defaultCurrency": "SHP",
+    "currencies": [
+      "SHP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "KN",
+    "name": "St. Kitts & Nevis",
+    "flagEmoji": "🇰🇳",
+    "callingCode": "+1869",
+    "region": "Americas",
+    "defaultCurrency": "XCD",
+    "currencies": [
+      "XCD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "LC",
+    "name": "St. Lucia",
+    "flagEmoji": "🇱🇨",
+    "callingCode": "+1758",
+    "region": "Americas",
+    "defaultCurrency": "XCD",
+    "currencies": [
+      "XCD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "MF",
+    "name": "St. Martin",
+    "flagEmoji": "🇲🇫",
+    "callingCode": "+590",
+    "region": "Americas",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "PM",
+    "name": "St. Pierre & Miquelon",
+    "flagEmoji": "🇵🇲",
+    "callingCode": "+508",
+    "region": "Americas",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "VC",
+    "name": "St. Vincent & Grenadines",
+    "flagEmoji": "🇻🇨",
+    "callingCode": "+1784",
+    "region": "Americas",
+    "defaultCurrency": "XCD",
+    "currencies": [
+      "XCD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SD",
+    "name": "Sudan",
+    "flagEmoji": "🇸🇩",
+    "callingCode": "+249",
+    "region": "Africa",
+    "defaultCurrency": "SDG",
+    "currencies": [
+      "SDG"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SR",
+    "name": "Suriname",
+    "flagEmoji": "🇸🇷",
+    "callingCode": "+597",
+    "region": "Americas",
+    "defaultCurrency": "SRD",
+    "currencies": [
+      "SRD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SJ",
+    "name": "Svalbard & Jan Mayen",
+    "flagEmoji": "🇸🇯",
+    "callingCode": "+4779",
+    "region": "Europe",
+    "defaultCurrency": "NOK",
+    "currencies": [
+      "NOK"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SE",
+    "name": "Sweden",
+    "flagEmoji": "🇸🇪",
+    "callingCode": "+46",
+    "region": "Europe",
+    "defaultCurrency": "SEK",
+    "currencies": [
+      "SEK"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "CH",
+    "name": "Switzerland",
+    "flagEmoji": "🇨🇭",
+    "callingCode": "+41",
+    "region": "Europe",
+    "defaultCurrency": "CHF",
+    "currencies": [
+      "CHF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "SY",
+    "name": "Syria",
+    "flagEmoji": "🇸🇾",
+    "callingCode": "+963",
+    "region": "Asia",
+    "defaultCurrency": "SYP",
+    "currencies": [
+      "SYP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "ST",
+    "name": "São Tomé & Príncipe",
+    "flagEmoji": "🇸🇹",
+    "callingCode": "+239",
+    "region": "Africa",
+    "defaultCurrency": "STN",
+    "currencies": [
+      "STN"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "TW",
+    "name": "Taiwan",
+    "flagEmoji": "🇹🇼",
+    "callingCode": "+886",
+    "region": "Asia",
+    "defaultCurrency": "TWD",
+    "currencies": [
+      "TWD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "TJ",
+    "name": "Tajikistan",
+    "flagEmoji": "🇹🇯",
+    "callingCode": "+992",
+    "region": "Asia",
+    "defaultCurrency": "TJS",
+    "currencies": [
+      "TJS"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "TZ",
+    "name": "Tanzania",
+    "flagEmoji": "🇹🇿",
+    "callingCode": "+255",
+    "region": "Africa",
+    "defaultCurrency": "TZS",
+    "currencies": [
+      "TZS"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "TH",
+    "name": "Thailand",
+    "flagEmoji": "🇹🇭",
+    "callingCode": "+66",
+    "region": "Asia",
+    "defaultCurrency": "THB",
+    "currencies": [
+      "THB"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "TL",
+    "name": "Timor-Leste",
+    "flagEmoji": "🇹🇱",
+    "callingCode": "+670",
+    "region": "Asia",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "USD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "TG",
+    "name": "Togo",
+    "flagEmoji": "🇹🇬",
+    "callingCode": "+228",
+    "region": "Africa",
+    "defaultCurrency": "XOF",
+    "currencies": [
+      "XOF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "TK",
+    "name": "Tokelau",
+    "flagEmoji": "🇹🇰",
+    "callingCode": "+690",
+    "region": "Oceania",
+    "defaultCurrency": "NZD",
+    "currencies": [
+      "NZD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "TO",
+    "name": "Tonga",
+    "flagEmoji": "🇹🇴",
+    "callingCode": "+676",
+    "region": "Oceania",
+    "defaultCurrency": "TOP",
+    "currencies": [
+      "TOP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "TT",
+    "name": "Trinidad & Tobago",
+    "flagEmoji": "🇹🇹",
+    "callingCode": "+1868",
+    "region": "Americas",
+    "defaultCurrency": "TTD",
+    "currencies": [
+      "TTD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "TN",
+    "name": "Tunisia",
+    "flagEmoji": "🇹🇳",
+    "callingCode": "+216",
+    "region": "Africa",
+    "defaultCurrency": "TND",
+    "currencies": [
+      "TND"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "TM",
+    "name": "Turkmenistan",
+    "flagEmoji": "🇹🇲",
+    "callingCode": "+993",
+    "region": "Asia",
+    "defaultCurrency": "TMT",
+    "currencies": [
+      "TMT"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "TC",
+    "name": "Turks & Caicos Islands",
+    "flagEmoji": "🇹🇨",
+    "callingCode": "+1649",
+    "region": "Americas",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "USD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "TV",
+    "name": "Tuvalu",
+    "flagEmoji": "🇹🇻",
+    "callingCode": "+688",
+    "region": "Oceania",
+    "defaultCurrency": "AUD",
+    "currencies": [
+      "AUD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "TR",
+    "name": "Türkiye",
+    "flagEmoji": "🇹🇷",
+    "callingCode": "+90",
+    "region": "Asia",
+    "defaultCurrency": "TRY",
+    "currencies": [
+      "TRY"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "UM",
+    "name": "U.S. Outlying Islands",
+    "flagEmoji": "🇺🇲",
+    "callingCode": "+1",
+    "region": "Oceania",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "USD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "VI",
+    "name": "U.S. Virgin Islands",
+    "flagEmoji": "🇻🇮",
+    "callingCode": "+1340",
+    "region": "Americas",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "USD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "UG",
+    "name": "Uganda",
+    "flagEmoji": "🇺🇬",
+    "callingCode": "+256",
+    "region": "Africa",
+    "defaultCurrency": "UGX",
+    "currencies": [
+      "UGX"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "UA",
+    "name": "Ukraine",
+    "flagEmoji": "🇺🇦",
+    "callingCode": "+380",
+    "region": "Europe",
+    "defaultCurrency": "UAH",
+    "currencies": [
+      "UAH"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "AE",
+    "name": "United Arab Emirates",
+    "flagEmoji": "🇦🇪",
+    "callingCode": "+971",
+    "region": "Asia",
+    "defaultCurrency": "AED",
+    "currencies": [
+      "AED"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "GB",
+    "name": "United Kingdom",
+    "flagEmoji": "🇬🇧",
+    "callingCode": "+44",
+    "region": "Europe",
+    "defaultCurrency": "GBP",
+    "currencies": [
+      "GBP"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "US",
+    "name": "United States",
+    "flagEmoji": "🇺🇸",
+    "callingCode": "+1",
+    "region": "Americas",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "USD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "UY",
+    "name": "Uruguay",
+    "flagEmoji": "🇺🇾",
+    "callingCode": "+598",
+    "region": "Americas",
+    "defaultCurrency": "UYU",
+    "currencies": [
+      "UYU"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "UZ",
+    "name": "Uzbekistan",
+    "flagEmoji": "🇺🇿",
+    "callingCode": "+998",
+    "region": "Asia",
+    "defaultCurrency": "UZS",
+    "currencies": [
+      "UZS"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "VU",
+    "name": "Vanuatu",
+    "flagEmoji": "🇻🇺",
+    "callingCode": "+678",
+    "region": "Oceania",
+    "defaultCurrency": "VUV",
+    "currencies": [
+      "VUV"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "VA",
+    "name": "Vatican City",
+    "flagEmoji": "🇻🇦",
+    "callingCode": "+39",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "VE",
+    "name": "Venezuela",
+    "flagEmoji": "🇻🇪",
+    "callingCode": "+58",
+    "region": "Americas",
+    "defaultCurrency": "VES",
+    "currencies": [
+      "VES"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "VN",
+    "name": "Vietnam",
+    "flagEmoji": "🇻🇳",
+    "callingCode": "+84",
+    "region": "Asia",
+    "defaultCurrency": "VND",
+    "currencies": [
+      "VND"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "WF",
+    "name": "Wallis & Futuna",
+    "flagEmoji": "🇼🇫",
+    "callingCode": "+681",
+    "region": "Oceania",
+    "defaultCurrency": "XPF",
+    "currencies": [
+      "XPF"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "EH",
+    "name": "Western Sahara",
+    "flagEmoji": "🇪🇭",
+    "callingCode": "+212",
+    "region": "Africa",
+    "defaultCurrency": "MAD",
+    "currencies": [
+      "MAD"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "YE",
+    "name": "Yemen",
+    "flagEmoji": "🇾🇪",
+    "callingCode": "+967",
+    "region": "Asia",
+    "defaultCurrency": "YER",
+    "currencies": [
+      "YER"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "ZM",
+    "name": "Zambia",
+    "flagEmoji": "🇿🇲",
+    "callingCode": "+260",
+    "region": "Africa",
+    "defaultCurrency": "ZMW",
+    "currencies": [
+      "ZMW"
+    ],
+    "currencyFallback": false
+  },
+  {
+    "code": "ZW",
+    "name": "Zimbabwe",
+    "flagEmoji": "🇿🇼",
+    "callingCode": "+263",
+    "region": "Africa",
+    "defaultCurrency": "USD",
+    "currencies": [
+      "USD",
+      "ZWG"
+    ],
+    "currencyFallback": true
+  },
+  {
+    "code": "AX",
+    "name": "Åland Islands",
+    "flagEmoji": "🇦🇽",
+    "callingCode": "+358",
+    "region": "Europe",
+    "defaultCurrency": "EUR",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyFallback": false
+  }
+]

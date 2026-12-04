@@ -72,5 +72,5 @@ const url=wa(message);$('waFallback').href=url;window.open(url,'_blank','noopene
 if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('revealed');observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.cards .card').forEach(card=>{card.classList.add('reveal-pending');observer.observe(card)})}
 </script>
 <script src="./assets/contact/floating-whatsapp.js" defer></script>
-<script src="assets/localization/core.js"></script><script src="assets/localization/selectors.js"></script></body>
+<script src="assets/localization/core.js"></script><script src="assets/localization/fx.js"></script><script src="assets/localization/selectors.js"></script></body>
 </html>

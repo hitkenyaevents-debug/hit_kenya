@@ -1,0 +1,2 @@
+// Run node assets/localization/build-data.cjs after editing the canonical JSON files.
+const fs=require('node:fs'),path=require('node:path');const dir=__dirname;let code=fs.readFileSync(path.join(dir,'core-template.js'),'utf8');for(const name of ['countries','currencies'])code=code.replace('/*'+name.toUpperCase()+'*/[]',JSON.stringify(JSON.parse(fs.readFileSync(path.join(dir,name+'.json'),'utf8'))));fs.writeFileSync(path.join(dir,'core.js'),code);

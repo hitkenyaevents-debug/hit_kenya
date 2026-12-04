@@ -68,5 +68,5 @@ document.getElementById('creatorForm').addEventListener('submit',e=>{e.preventDe
 const bar=document.getElementById('searchBar'),search=document.getElementById('creatorSearch');document.getElementById('searchToggle').addEventListener('click',()=>{bar.classList.toggle('open');if(bar.classList.contains('open'))search.focus()});document.getElementById('clearSearch').addEventListener('click',()=>{search.value='';filterCreator();search.focus()});search.addEventListener('input',filterCreator);
 function filterCreator(){const q=search.value.trim().toLowerCase();let matches=0;document.querySelectorAll('.profile').forEach(c=>{const show=!q||(c.dataset.search||'').includes(q);c.style.display=show?'':'none';if(show)matches++});const opp=document.getElementById('opportunities');const oppMatch=!q||opp.dataset.search.includes(q);opp.style.display=oppMatch?'':'none';document.getElementById('noResults').classList.toggle('visible',!!q&&!matches&&!oppMatch)}
 </script>
-<script src="assets/localization/core.js"></script><script src="assets/localization/selectors.js"></script></body>
+<script src="assets/localization/core.js"></script><script src="assets/localization/fx.js"></script><script src="assets/localization/selectors.js"></script></body>
 </html>
