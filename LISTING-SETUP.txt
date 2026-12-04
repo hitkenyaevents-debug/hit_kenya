@@ -1,0 +1,122 @@
+HIT KENYA — PROVIDER LISTING UPDATE
+=================================
+Merge this patch into the existing GitHub Pages repository. It assumes the
+latest Global Localization patch and earlier Login/Signup, Features and
+Partners assets are installed. The existing dealer pages are not removed.
+New routes: list/, list/venue/, list/property/, list/car-hire/, dashboard/,
+admin/listings/, listings/, listing/?id=... . The homepage adds a gold provider
+CTA and re-routes venue, property and car hire registration buttons. The Tours+
+page was taken from the available Lightweight archive and only gains a link
+bar; if you have a newer custom Tours+ file, keep it and copy just that bar.
+
+PREVIEW MODE — SAFE DEFAULT
+The seven-step wizard, sample form interaction, object-URL media previews,
+photo minimums, per-vehicle editors and rate/availability controls work on
+static hosting. No identity documents can be uploaded in this mode. No real
+account, server draft, notification, listing submission or approval is faked.
+Preview entries stay in memory and are lost when the page closes. Use sample
+information only. Public directory and admin/provider screens have honest empty
+states until an authorised API is configured.
+
+PRODUCTION CONNECTION (NOT DEPLOYED)
+1. Deploy an HTTPS backend implementing the existing AUTH-SETUP.txt contract.
+   Set assets/auth/config.js apiBase to its URL and dashboard:'dashboard/'.
+   The listing client inherits this URL or uses assets/listings/config.js.
+   Use verified sessions, CSRF tokens, strict origin CORS with credentials,
+   HttpOnly Secure cookies, account/IP rate limits, verified accounts, and RBAC.
+   Do not enable provider writes before the server is ready. Do not put private
+   keys or real documents in this repository. Keep backend source separately.
+2. Apply backend/listings/001-listings.sql to PostgreSQL in a migration environment.
+   Add trusted middleware and transactional repository procedures; these are
+   not included as deployable application endpoints. Enforce owner IDs, role,
+   immutable server-owned status, validation, quota, duplicate and consent checks.
+   Set app.user_id and app.role transaction-locally from verified sessions.
+   Grant least-privilege privileges to API/worker roles only; RLS denies direct
+   client writes beyond draft creation by design. The migration is a starting
+   schema, not a reviewed compliance guarantee.
+3. Create private quarantine/storage bucket, a private documents bucket or
+   equivalent private namespace, and a separate public derivative bucket/CDN.
+   Install @aws-sdk/client-s3 and @aws-sdk/s3-request-presigner in the backend.
+   upload-service.mjs is an S3-compatible reference implementation using 8 MiB
+   multipart uploads, short-lived signatures, ownership checks and authoritative
+   part-size verification. It requires repository and queue adapters and must
+   be security-reviewed/tested against your provider. CORS should allow PUT
+   from your origin and expose ETag. No public raw uploads. Configure lifecycle
+   cleanup for incomplete multipart sessions and orphaned files after 7 days.
+   Retry resumes stored parts within the session; after refresh a provider must
+   reselect the source file and match the upload ID; durable resume UI is pending.
+4. Implement worker pipeline described in upload-service.mjs: server-side
+   magic-byte inspection, antivirus, HEIC conversion, EXIF/GPS removal, responsive
+   images, H.264/HLS and video posters, moderation before publication. Suggested
+   tools are libvips/Sharp, FFmpeg/FFprobe, ClamAV and a chosen moderation service.
+   No specific moderation or processing vendor has been configured. Failed,
+   unscanned, oversized, inappropriate and unprocessed files stay quarantined.
+   Only ready public derivatives may appear in public listing snapshots.
+5. Implement notification jobs (email/WhatsApp/SMS with consent), audit logging,
+   document expiry reminders and automatic insurance pause. Require verification
+   before publishing, and re-review major changes. Do not expose contact or
+   vehicle plate/private documents unless explicitly authorised. Provide deletion
+   and retention controls. Review Kenya Data Protection Act obligations with
+   qualified advisers and document data-processing arrangements.
+
+API CONTRACT (relative to configured API base; JSON unless noted)
+GET session -> {status:'authenticated',role:'provider'|'admin'|'moderator'}
+GET csrf -> {csrfToken}; all writes need X-CSRF-Token and a valid session.
+POST listings -> {id}; PATCH listings/:id -> {id}; GET listings/:id ->
+ {id,type,status,step,fields,vehicles,media,documents,rights}; provider owns all.
+ Client draft payload is {type,step,fields,vehicles,media,documents,rights,consent}.
+ Never trust client-supplied status, owner, media URL, readiness or private keys.
+ Vehicle/media client IDs must be mapped to verified records; validate all fields,
+ including original ISO currency and monetary amount. Persist upload references
+ independently from drafts; use transactions/idempotency for writes. Do not
+ accept a media 'ready' claim from browser state. Use currency decimal metadata
+ and integer minor units or exact decimals for production financial values.
+GET listings -> {items:[{id,type,status,title,city,country,currency,price,cover}]}
+GET listings/:id/media -> {items:[{id,status,url,thumbnail}]}
+POST listings/:id/uploads -> {id,partSize,parts:[{number,etag}]}; payload includes
+ name,size,contentType,mediaType,vehicleId,private,resumeId,documentKind.
+POST uploads/:id/parts {number} -> {url,headers}; /checkpoint {number,etag};
+ /complete {parts:[{number,etag}]} -> {uploadId,status:'processing'}.
+ Map upload IDs to listing media IDs. Persist caption, alt, category, cover and
+ order. Deleting or replacing a draft media record must revoke its access and
+ schedule cleanup, not merely hide the browser thumbnail.
+POST listings/:id/submit {consent,rights}: revalidate every field and media item,
+ confirm photo floor (5 venue, 6 property, 5 per car), rights, ready status,
+ verification and consent; transition to Pending review, not Live.
+GET admin/listings -> {items:...}; GET admin/listings/:id -> fields, media,
+ documents with short-lived signedUrl only after checking reviewer permissions.
+POST admin/listings/:id/review {action,reason}: validate admin/moderator policy,
+ audit transition; publish a sanitised public snapshot only after approval.
+GET public/listings -> {items:...}; GET public/listings/:id -> only Live sanitized
+ public data, ready media, approximate location, public availability, original
+ price/currency, safe contact route; never private documents or keys.
+
+ASSUMPTIONS AND LIMITATIONS
+- MapPicker currently accepts coordinates and links to OpenStreetMap; draggable
+  marker, map autocomplete and multiple mapped pickup records need a map API.
+- Availability controls block individual dates; iCal sync, recurring rules,
+  booking engine, actual checkout and availability conflict checks are pending.
+- Optional descriptions use plain text; rich text and AI polishing are not wired.
+- Media preview supports browser-decodable formats. HEIC conversion, video
+  posters, blur/dark/content checks, content-hash duplicate detection and
+  cross-session resume UI require further processing/implementation; current
+  client warns for low resolution/portrait and detects same-name/size/time files.
+- Floor-plan files are treated as private review documents until approved for
+  publication. Car company logo upload and dedicated 360-photo rendering are
+  not implemented. Private documents are disabled in offline preview.
+- Provider/admin actions, database persistence, upload pipeline, secure role
+  enforcement, status notifications and expiry jobs require deployed services.
+- Public listing schema is generated from approved API data; static crawlers may
+  need server rendering and a sitemap for discoverability. Public booking and
+  report buttons route to HIT KENYA enquiry channels, not a booking backend.
+- Global currency formatting reuses existing localisation; actual billing stays
+  in entered currency. Provider inventory is never fabricated.
+- Existing auth config dashboard route is updated; preserve any API credentials
+  or custom settings already configured in your own deployment.
+
+TESTS
+Run node tests/listings-validation.test.cjs (36 assertions). The isolated Chromium
+checks exercised required-field validation, step navigation, rejected SVG,
+multiple vehicles, seven route screens and narrow mobile width. No page errors
+in those isolated checks. Full page navigation was blocked by the test runtime;
+production routing, storage upload, SQL migration and auth endpoints untested.
