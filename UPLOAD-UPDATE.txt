@@ -1,0 +1,9 @@
+HIT KENYA — cover image and additional media update
+
+Upload assets/listings/app.js and assets/listings/listings.css to the same paths in your existing GitHub repository. Do not replace index.html or other pages. Requires the previously supplied Provider Listings update; compatible with the Cookie Consent update.
+
+Open list/venue/, list/property/ or list/car-hire/, fill in the required preceding steps and open Step 4 (Photos and videos). Cover Image is a single photo. Selecting a new cover keeps the previous image in Additional Media, subject to the existing 30-photo limit. Additional Media accepts multiple photos and videos. Camera buttons open the device's camera where supported. First additional photo becomes cover if none exists. Deleting a cover promotes another photo if available.
+
+Existing limits: venue 5 photos; property 6 photos; car hire 5 photos per vehicle. 30 photos, 3 videos per listing/vehicle; photo 10 MB, video 200 MB and 120 seconds. SVG and executable files are not allowed. Preview mode does not send files to a server. Live storage/processing, authentication and publication require the existing listing backend integration. No changes to the backend, cookie system, pricing, navigation or other page files.
+
+Tests: 36 existing validation assertions passed. Isolated mobile Chromium tests passed for all three wizards (two upload zones, thumbnail display, adding multiple photos, changing and deleting cover, rejecting a video as cover). Full live deployment and server uploads are unverified. Refresh with Ctrl+F5 after GitHub Pages deploys.
