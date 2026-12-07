@@ -1,0 +1,20 @@
+HIT KENYA — DEPARTMENT CONTROL CENTRE (FRONT-END PREVIEW)
+
+INSTALL
+Merge admin/control-center/ and assets/admin-center/ into the website repository. Do not replace existing index.html, dashboard/index.html, admin/listings/index.html or other files. Open /admin/control-center/ relative to your site root. For GitHub project Pages the repository path comes first. You can also open admin/control-center/index.html locally after extracting the ZIP. No external dependencies are needed.
+
+The 30 workspaces are configured in assets/admin-center/departments.js. Each has its own record fields, statuses, public-area link (where known), filters, edit form and CSV export. The overview, search, record counts and activity log reflect only in-memory preview records. Load sample data to explore. Refreshing clears everything. No real credentials, payments, documents, or personal information should be entered. No backend requests are sent. No authentication or actual role checks are implemented. Noindex is not a security boundary. Do not use this preview for live administration.
+
+NEXT: SERVER INTEGRATION
+1. Connect the existing authentication provider, verify sessions server-side, enforce staff permissions per department and action, and require MFA for privileged staff. Route unauthorised requests to login or 403. Never grant admin privileges from browser settings or user input.
+2. Establish a canonical relational schema (accounts/roles, events/orders/tickets/check-ins, listings/vehicles/availability, campaigns/applications, assets, content, cases, subscriptions, payments, audit records). Reuse previous migrations after auditing conflicts. Department forms are lightweight preview records, not final database schemas. Existing provider dashboard and review queue remain unchanged.
+3. Replace in-memory CRUD with authorised API endpoints, pagination, validation and audit logging. Separate approve/publish actions with explicit server checks. Enforce owner scoping and department-level access. Add confirmation and change reasons for destructive/privileged actions; enforce version checking and idempotency where necessary.
+4. Finance must read verified payment and settlement data; it must not infer payment success from a form or an editable status. Integrate M-Pesa and a suitable payment provider with server-side callback verification, unique transaction references and reconciliation. No funds are moved by this preview.
+5. Use signed private media access, malware scanning, moderation, storage quotas, and compliant retention. Add analytics from consented telemetry only. Connect shared localisation and cookie preferences to the production admin shell as required.
+6. Run role-based security tests, API integration tests, accessibility checks and full deployment tests before opening the dashboard to staff.
+
+ASSUMPTIONS
+The department names are a proposed structure based on the available site pages and earlier project scope. This is an isolated preview, not a replacement for the live website or the provider dashboard. All displayed records are fictional or manually entered in memory. No published record, approval, report, transaction, or real account is created. The workspace uses local CSS and JS and does not itself set cookies or track visitors. Existing shared cookie preferences remain unchanged on public pages. Some public routes are landing pages, not yet functional service databases; verify against the deployed repository.
+
+TEST RESULTS
+JavaScript syntax checks, 30 department configuration checks and isolated Chromium tests passed: all department routes, sample data, create/edit/delete, search, status filter, CSV export, department finder, fresh session reset and mobile drawer. File navigation was blocked by the test environment, so scripts and CSS were loaded inline. Live deployment, backend auth, full accessibility and cross-browser tests are outstanding.
