@@ -1,0 +1,11 @@
+HIT KENYA — SECURE OWNER / STAFF SIGN-IN FIX
+
+Upload the contents of this ZIP to the root of the existing hit_kenya repository. Merge the assets, owner and staff folders, allowing replacement of files inside those folders. Do not upload a nested ZIP folder. No homepage, pricing, public login, or public website files are included.
+
+Owner sign-in: https://hitkenyaevents-debug.github.io/hit_kenya/owner/login/
+Owner dashboard entry: https://hitkenyaevents-debug.github.io/hit_kenya/owner/
+Staff sign-in: https://hitkenyaevents-debug.github.io/hit_kenya/staff/login/
+
+Commit changes, wait until GitHub Pages deployment is complete, then refresh Ctrl+F5. Enter the owner email and password privately on the HTTPS page and complete authenticator setup. The database owner role is already assigned. Do not send your password, MFA setup key or code to anyone. If sign-in stays disabled, check all seven files in assets/workforce are present and not nested inside another directory. Demo entry is disabled on these live routes. No migration is included or needed for this patch. The old admin/control-center prototype is not the live owner login.
+
+The static portal only connects internal workforce records, not real payments or publishing. No private credentials are in the archive. Actual live authentication, MFA and deployment must be verified with your account. Isolated browser tests use mocked network responses; these do not prove a real login works.
