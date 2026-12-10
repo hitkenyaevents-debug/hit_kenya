@@ -1,0 +1,3 @@
+/* Owner app installation only. Existing workforce layout is not overridden. */
+.hk-pwa-install{margin:18px 0 10px}.hk-pwa-install .btn{width:100%;border-color:#7e632e;color:#ffc54b}.hk-pwa-help{font-size:.85rem;line-height:1.5;color:#c4c4cc;margin:8px 0;overflow-wrap:anywhere}.hk-pwa-top{white-space:nowrap;color:#ffc54b}.hk-pwa-help[hidden], [data-hk-install][hidden]{display:none!important}
+@media(display-mode:standalone){[data-hk-install],.hk-pwa-help{display:none!important}}

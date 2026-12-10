@@ -1,0 +1,7 @@
+HIT KENYA OWNER PWA — installation
+
+Merge only the owner/ folder into the current repository. Do not delete other files. This patch is based on the Android Desktop Layout ZIP and depends on the existing live workforce assets, including the Owner MFA Recovery update. The employee portal, public homepage, Google OAuth and Supabase database are not modified.
+
+After GitHub Pages deploys, open https://hitkenyaevents-debug.github.io/hit_kenya/owner/ in Chrome on Android (not in an in-app browser). Tap Install owner app or Chrome menu > Add to Home screen > Install (labels vary). Open HIT Owner from the home screen, sign in with the authorised Google account, and complete authenticator verification. If Google opens a separate browser context and the PKCE login cannot return to the app, use the regular Chrome owner portal and report the error without sharing secrets. No changes to redirect URLs should be needed for the existing callback.
+
+The manifest scope is only owner/. The service worker performs network-only owner navigation and serves a generic connection-required screen if offline. It does not cache any pages or private records. Existing authentication code holds tokens in memory; relaunch or refresh may require a fresh login. There is no native APK, push notification or Play Store submission. Installation is browser-controlled and must be tested on the actual phone.
