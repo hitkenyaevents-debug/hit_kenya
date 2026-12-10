@@ -1314,7 +1314,7 @@ body.route-view #hk-main-header{display:block!important}
 </header>
 <!-- HIT KENYA navigation: pricing enquiries and login preview -->
 <dialog class="hk-nav-dialog" id="hkPricingDialog" aria-labelledby="hkPricingTitle"><div class="hk-nav-dialog-inner"><button type="button" class="hk-nav-close" aria-label="Close pricing" data-hk-close>×</button><div class="eyebrow">HIT KENYA · GLOBAL</div><h2 id="hkPricingTitle">Pricing &amp; country</h2><p>Select your country and preferred currency to request pricing for your needs. Converted prices are display estimates only; billing remains in the original currency.</p><div class="hk-nav-field"><label for="hkNavCountry">Country / territory</label><select id="hkNavCountry"><option value="KE">Kenya</option></select></div><div class="hk-nav-field"><label for="hkNavCurrency">Preferred currency</label><select id="hkNavCurrency"></select></div><div class="hk-nav-field"><label for="hkNavService">What do you need?</label><select id="hkNavService"><option>Event ticketing and listings</option><option>Brand partnerships</option><option>Marketplace and vendor services</option><option>Tours, travel and accommodation</option><option>Media and creative services</option><option>Other services</option></select></div><p class="hk-nav-note">The HIT KENYA team will confirm rates and availability.</p><button type="button" class="hk-nav-control hk-nav-signup hk-nav-full" id="hkNavQuote">Request pricing on WhatsApp ↗</button><a class="hk-nav-contact-link" href="pricing.html">View HIT KENYA plans</a><a class="hk-nav-contact-link" id="hkNavEmail" href="mailto:hitkenyaevents@gmail.com">Request pricing by email ↗</a><a class="hk-nav-contact-link" href="contact.html">Contact HIT KENYA for a quotation</a></div></dialog>
-<dialog class="hk-nav-dialog" id="hkLoginDialog" aria-labelledby="hkLoginTitle"><div class="hk-nav-dialog-inner"><button type="button" class="hk-nav-close" aria-label="Close login" data-hk-close>×</button><div class="eyebrow">ONE HIT KENYA ACCOUNT</div><h2 id="hkLoginTitle">Welcome back.</h2><p>Live account sign-in is not connected yet. You can explore the Creator Hub demo or contact HIT KENYA for account support.</p><a class="hk-nav-control hk-nav-signup hk-nav-full" href="creator-opportunities.html#/profile">Explore creator account demo ↗</a><button class="hk-nav-control hk-nav-full" type="button" data-hk-action="signup">Create an account</button><a class="hk-nav-contact-link" href="contact.html">Account support</a></div></dialog>
+<dialog class="hk-nav-dialog" id="hkLoginDialog" aria-labelledby="hkLoginTitle"><div class="hk-nav-dialog-inner"><button type="button" class="hk-nav-close" aria-label="Close login" data-hk-close>×</button><div class="eyebrow">ONE HIT KENYA ACCOUNT</div><h2 id="hkLoginTitle">Welcome back.</h2><p>Choose your customer or employee account, or register as a new customer.</p><a class="hk-nav-control hk-nav-signup hk-nav-full" href="dashboard-login/">Account Access Centre →</a><a class="hk-nav-contact-link" href="contact.html">Account support</a></div></dialog>
 
 
 <main>
@@ -2304,18 +2304,12 @@ body.route-view #hk-main-header{display:block!important}
 <!-- ACCOUNT -->
 <div class="modal" id="accountModal">
   <div class="modal-box card">
-    <button class="close" onclick="closeModal('accountModal')">×</button>
-    <div class="eyebrow">ONE HIT KENYA ACCOUNT</div><h2>CREATE YOUR ACCOUNT.</h2>
-    <p class="muted">One account can connect tickets, events, media, marketplace services, bookings and Foundation features.</p>
-    <div class="form-grid">
-      <div class="field"><label>FULL NAME</label><input placeholder="Your name"></div>
-      <div class="field"><label>PHONE / WHATSAPP</label><input placeholder="+254"></div>
-      <div class="field full"><label>EMAIL</label><input type="email" placeholder="you@example.com"></div>
-      <div class="field"><label>PASSWORD</label><input type="password" placeholder="••••••••"></div>
-      <div class="field"><label>ACCOUNT TYPE</label><select id="accountType"><option>Customer</option><option>Event Organiser</option><option>Vendor</option><option>Influencer</option><option>Foundation Coordinator</option></select></div>
-    </div>
-    <button class="btn" style="width:100%;margin-top:14px" onclick="showNotice('accountMessage','Account registration is a preview only. Connect authentication and OTP services to activate account creation.')">CONTINUE →</button><p id="accountMessage" class="result" aria-live="polite"></p>
-    <div class="public-warning">OTP verification confirms the contact. HIT KENYA approval / blue verification is a separate backend process for accounts that require approval.</div>
+    <button class="close" onclick="closeModal('accountModal')" aria-label="Close account options">×</button>
+    <div class="eyebrow">ONE HIT KENYA ACCOUNT</div><h2>YOUR HIT KENYA ACCOUNT.</h2>
+    <p class="muted">Register as a customer or business partner, or sign in to your existing customer or authorised staff account.</p>
+    <a class="btn" style="display:block;text-align:center;width:100%;margin-top:14px" href="dashboard-login/">ACCOUNT ACCESS CENTRE →</a>
+    <a class="btn" style="display:block;text-align:center;width:100%;margin-top:10px" href="signup/?next=dashboard/">CREATE A CUSTOMER ACCOUNT →</a>
+    <div class="public-warning">Employee registration is invitation only. Business access is subject to HIT KENYA approval.</div>
   </div>
 </div>
 
@@ -3704,7 +3698,7 @@ open.addEventListener('click',()=>toggle(form.hidden));cancel.addEventListener('
 (()=>{const header=document.getElementById('hk-main-header'),panel=document.getElementById('mobilePanel'),toggle=document.getElementById('hkNavToggle'),pricing=document.getElementById('hkPricingDialog'),login=document.getElementById('hkLoginDialog');
 const closeMenu=()=>{panel.hidden=true;toggle.setAttribute('aria-expanded','false');header.querySelector('.hk-nav-more').open=false;};
 toggle.addEventListener('click',()=>{panel.hidden=!panel.hidden;toggle.setAttribute('aria-expanded',String(!panel.hidden))});
-function run(action){closeMenu();if(action==='home'){goHome();return}if(action.startsWith('route:')){goRoute(action.slice(6));return}if(action.startsWith('section:')){goHome();requestAnimationFrame(()=>document.getElementById(action.slice(8))?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}));return}if(action==='pricing'){pricing.showModal();return}if(action==='login'||action==='signup'){const dest=new URL(action+'/',location.href);dest.searchParams.set('next',location.href);location.assign(dest.href);return}if(action==='demo')openModal('demoModal');}
+function run(action){closeMenu();if(action==='home'){goHome();return}if(action.startsWith('route:')){goRoute(action.slice(6));return}if(action.startsWith('section:')){goHome();requestAnimationFrame(()=>document.getElementById(action.slice(8))?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}));return}if(action==='pricing'){pricing.showModal();return}if(action==='login'){location.assign(new URL('dashboard-login/',location.href).href);return}if(action==='signup'){location.assign(new URL('signup/?next=dashboard/',location.href).href);return}if(action==='demo')openModal('demoModal');}
 for(const el of [header,login])el.addEventListener('click',e=>{const a=e.target.closest('[data-hk-action]');if(a){e.preventDefault();run(a.dataset.hkAction)}});
 for(const d of [login,pricing]){d.querySelector('[data-hk-close]').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()})}
 header.addEventListener('click',e=>{if(e.target.closest('a[href]')&&!e.target.closest('[data-hk-action]'))closeMenu()});document.addEventListener('click',e=>{if(!header.contains(e.target))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
