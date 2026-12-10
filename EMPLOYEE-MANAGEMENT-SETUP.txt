@@ -1,0 +1,19 @@
+HIT KENYA — Employee Management Centre
+
+INSTALL
+Merge assets/, owner/ and staff/ into the existing GitHub repository. Do not replace the rest of the site. This patch is based on the latest Mobile Dashboards & Owner App Update and the preceding Owner MFA Recovery / Owner Sign-in Fix. Existing CSS, PWA manifest, icons, service worker and public website pages are retained. Preserve any independent edits when merging. Commit and refresh. Owner: /owner/ → Employee management. Staff: /staff/login/ → My attendance & tasks.
+
+LIVE BACKEND
+The employee management migration and hk-staff-invite Edge Function have already been installed on project hit-kenya-backend. Do not rerun them. The function validates the caller using the owner's existing MFA-protected RPC before requesting a Supabase Auth invitation. No service-role key is included in browser files. Workforce invitations are email-bound, expire after seven days, can be cancelled, and only create a department assignment after a confirmed matching email and AAL2 verification. Existing verified employee accounts can be assigned from the existing Staff access & roles screen. The directory also shows these assignments.
+
+EMAIL CONFIGURATION REQUIRED BEFORE SENDING INVITATIONS
+1. In Supabase Authentication → URL Configuration add this exact redirect URL (keep existing URLs):
+https://hitkenyaevents-debug.github.io/hit_kenya/staff/accept/
+2. Configure custom SMTP using a verified sender and an email provider within your approved budget. Supabase's built-in sender is restricted to project team addresses and is not suitable for general staff invitations. No provider has been connected or paid plan enabled. Do not paste secrets into chat or GitHub.
+3. Owner opens Employee management, creates an invitation, then clicks Send email for the pending record. An accepted email request is not proof of delivery. An invited employee opens the original email link, chooses a private password at /staff/accept/, then signs in via /staff/login/ and completes authenticator verification. For an existing verified account, use the staff login and complete MFA (or assign access directly via Staff access & roles). If invitation email fails, inspect SMTP settings; do not share one-time links or passwords.
+
+ATTENDANCE / TASKS
+Clock-in/out uses server timestamps. This is self-reported attendance, not payroll, GPS tracking or surveillance. Employees see their own work and activity. Owners can assign tasks, manage department roles, suspend/reinstate or permanently revoke workforce access. Suspension closes open attendance shifts and blocks workforce database operations; revocation also removes memberships and cancels unfinished tasks. General customer authentication is not disabled by workforce suspension. Owner activity includes recorded workforce actions, not all device usage. Recent record windows: attendance last 90 days or open shifts (up to 500), tasks up to 500, invitations up to 200, activity up to 200. Time displayed Africa/Nairobi.
+
+TESTING & LIMITATIONS
+Live SQL tests passed for correct invited email, wrong email rejection, AAL1 denial, single-use acceptance, duplicate clock-in/out prevention, assigned department task restriction, employee visibility and suspension. Temporary records were rolled back. Browser simulations passed desktop owner and 390px owner/staff for invitations, attendance and task status. Actual GitHub deployment, real invitation email delivery, password setup and live employee sign-in still require testing. No actual invitations have been sent. Security Advisor reports password leak protection disabled and informational no-policy notices for intentionally restricted tables. Review before production. Existing owner Google interface and MFA remain; server-side owner Google-only enforcement is not changed. Use unique strong passwords and MFA. No payments or public-service integration changed.
