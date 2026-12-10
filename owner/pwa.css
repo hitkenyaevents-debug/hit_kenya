@@ -1,3 +1,6 @@
 /* Owner app installation only. Existing workforce layout is not overridden. */
 .hk-pwa-install{margin:18px 0 10px}.hk-pwa-install .btn{width:100%;border-color:#7e632e;color:#ffc54b}.hk-pwa-help{font-size:.85rem;line-height:1.5;color:#c4c4cc;margin:8px 0;overflow-wrap:anywhere}.hk-pwa-top{white-space:nowrap;color:#ffc54b}.hk-pwa-help[hidden], [data-hk-install][hidden]{display:none!important}
 @media(display-mode:standalone){[data-hk-install],.hk-pwa-help{display:none!important}}
+/* Readable install prompt and safe standalone viewport. */
+@media(max-width:950px){.hk-pwa-help{font-size:14px;line-height:1.6}.hk-pwa-install .btn{min-height:48px}.hk-pwa-top{min-height:44px}}
+@media(display-mode:standalone){.workforce-app .shell{min-height:100dvh}.auth-wrap{min-height:100dvh}.workforce-app footer{padding-bottom:max(16px,env(safe-area-inset-bottom))}.workforce-app .sidebar .sidefoot{padding-bottom:max(14px,env(safe-area-inset-bottom))}}

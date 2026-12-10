@@ -21,6 +21,6 @@
   }));
   sync();
   if ('serviceWorker' in navigator && isSecureContext) {
-    navigator.serviceWorker.register(new URL('sw.js',scope), {scope:scope.pathname,updateViaCache:'none'}).catch(()=>{});
+    navigator.serviceWorker.register(new URL('sw.js',scope), {scope:scope.pathname,updateViaCache:'none'}).catch(()=>{if(!standalone())show('App installation is unavailable in this browser. You can still sign in securely using Chrome.');});
   }
 })();

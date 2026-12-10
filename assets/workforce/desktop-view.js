@@ -1,31 +1,17 @@
-/* Presentation only: keep the desktop workspace on narrow touch devices.
-   Sign-in stays at the normal mobile viewport. No auth state or API is changed. */
-(() => {
-  'use strict';
-  const viewport = document.querySelector('meta[name="viewport"]');
-  const original = viewport?.getAttribute('content');
-  const app = document.getElementById('app');
-  if (!viewport || !app || !original) return;
-  const desktopWidth = 1280;
-  let active = false;
-  function deviceWidth() {
-    return screen.width || window.innerWidth;
-  }
-  function update(force = false) {
-    const useDesktop = !app.hidden && matchMedia('(pointer: coarse)').matches && deviceWidth() < 1100;
-    if (!force && useDesktop === active) return;
-    active = useDesktop;
-    if (active) {
-      const scale = Math.min(1, deviceWidth() / desktopWidth).toFixed(4);
-      viewport.setAttribute('content', `width=${desktopWidth},initial-scale=${scale}`);
-      document.documentElement.classList.add('hk-desktop-touch');
-    } else {
-      viewport.setAttribute('content', original);
-      document.documentElement.classList.remove('hk-desktop-touch');
-    }
-  }
-  new MutationObserver(() => update()).observe(app, { attributes: true, attributeFilter: ['hidden'] });
-  if (screen.orientation?.addEventListener) screen.orientation.addEventListener('change', () => update(true));
-  else window.addEventListener('orientationchange', () => update(true));
-  update();
+/* Responsive presentation only. Never modify credentials, sessions or record data. */
+(()=>{
+ 'use strict';
+ const viewport=document.querySelector('meta[name="viewport"]');
+ if(viewport)viewport.setAttribute('content','width=device-width, initial-scale=1');
+ document.documentElement.classList.remove('hk-desktop-touch');
+ const view=document.getElementById('view');
+ if(!view)return;
+ function enhanceTables(){
+  view.querySelectorAll('.table-wrap').forEach(w=>{
+   if(w.dataset.hkResponsive)return;
+   w.dataset.hkResponsive='true';w.tabIndex=0;w.setAttribute('role','region');w.setAttribute('aria-label','Records table, scroll horizontally for more columns');
+   const hint=document.createElement('p');hint.className='hk-table-hint';hint.textContent='Swipe left or right to view every table column →';w.before(hint);
+  });
+ }
+ new MutationObserver(enhanceTables).observe(view,{childList:true,subtree:true});enhanceTables();
 })();
