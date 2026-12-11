@@ -1515,28 +1515,28 @@ body.route-view #hk-main-header{display:block!important}
       <div class="ticket-icon">▱</div>
       <div><div class="eyebrow">TICKET SECURITY</div><h3>VERIFY YOUR TICKET</h3></div>
     </div>
-    <p>Enter your Ticket ID for a live status check when the secure verification service is connected. This preview does not validate entry.</p>
+    <p>Enter the complete Ticket ID from your purchased ticket to check its current status. Public verification does not record admission.</p>
     <div class="field">
-      <label>TICKET ID</label>
-      <input id="ticketId" placeholder="e.g. HK-8F9K2-3D7A">
+      <label for="ticketId">TICKET ID</label>
+      <input id="ticketId" placeholder="HK- followed by 32 characters" maxlength="35" autocomplete="off" spellcheck="false" autocapitalize="characters">
     </div>
-    <button class="btn" style="width:100%;margin-top:10px" onclick="verifyTicket()">VERIFY TICKET →</button>
-    <div id="verifyResult" class="result"></div>
+    <button class="btn" style="width:100%;margin-top:10px" id="hkTicketVerifyButton" onclick="verifyTicket()">VERIFY TICKET →</button>
+    <div id="verifyResult" class="result" role="status" aria-live="polite"></div>
     <div class="public-warning">Public verification never displays a QR code, barcode or private entry token. The QR is visible only to the authenticated buyer and authorised gate staff.</div>
   </div>
     <article class="card confirmation">
       <div class="status-row">
-        <div><div class="eyebrow">TICKET CONFIRMATION</div><div class="status">SAMPLE TICKET</div></div>
-        <span class="tag">DEMO ONLY</span>
+        <div><div class="eyebrow">TICKET CONFIRMATION</div><div class="status" id="hkTicketState">AWAITING VERIFICATION</div></div>
+        <span class="tag" id="hkTicketTag">LIVE CHECK</span>
       </div>
       <p class="muted" style="font-size:.68rem;margin-top:7px">Public confirmation shows ticket status and basic details only.</p>
       <div class="ticket-details">
-        <div class="detail"><small>EVENT</small><b>HIT KENYA LIVE</b></div>
-        <div class="detail"><small>TICKET TYPE</small><b>VIP</b></div>
-        <div class="detail"><small>TICKET NUMBER</small><b>HK-8F9K2-3D7A</b></div>
-        <div class="detail"><small>STATUS</small><b style="color:var(--green)">UNUSED</b></div>
+        <div class="detail"><small>EVENT</small><b id="hkTicketEvent">—</b></div>
+        <div class="detail"><small>TICKET TYPE</small><b id="hkTicketType">—</b></div>
+        <div class="detail"><small>TICKET NUMBER</small><b id="hkTicketNumber" style="overflow-wrap:anywhere">—</b></div>
+        <div class="detail"><small>STATUS</small><b id="hkTicketStatus">Not checked</b></div>
       </div>
-      <div class="privacy">🔒 QR code hidden for fraud prevention. The buyer sees the private QR only after purchase/login; gate staff access scanning tools separately.</div>
+      <div class="privacy">🔒 Private QR and manual entry code are visible only to the authenticated buyer. <a href="gate-check-in/" style="color:#ffca51">Authorised gate staff: check-in →</a></div>
     </article>
 
 
@@ -2606,29 +2606,8 @@ function escapeHtml(s){
 }
 
 async function verifyTicket(){
-  const id=document.getElementById('ticketId').value.trim().toUpperCase();
-  const box=document.getElementById('verifyResult');
-  box.className='result show invalid';
-  if(!id){box.innerHTML='<h4>ENTER A TICKET ID</h4><p>Please enter the Ticket ID printed on your confirmation.</p>';return;}
-  // Never treat a hard-coded demonstration ID as a valid entry ticket.
-  if(/(^|\.)github\.io$/i.test(location.hostname)||location.protocol==='file:'){
-    box.innerHTML='<h4>LIVE VERIFICATION IS NOT CONNECTED</h4><p>GitHub Pages cannot verify ticket ownership or entry status. Please contact HIT KENYA ticket support before relying on a ticket.</p>';
-    return;
-  }
-  box.innerHTML='<h4>CHECKING TICKET…</h4><p>Contacting the secure ticket service.</p>';
-  try{
-    const response=await fetch('/api/public/tickets/verify?ticketId='+encodeURIComponent(id),{headers:{Accept:'application/json'},cache:'no-store'});
-    if(!response.ok||!(response.headers.get('content-type')||'').includes('application/json'))throw new Error('Ticket verification is not available.');
-    const data=await response.json();
-    const state=String(data.status||'');
-    if(!data.ok||!['VALID_UNUSED','USED','CANCELLED','REFUNDED','NOT_FOUND'].includes(state))throw new Error('Ticket verification is not available.');
-    const title={VALID_UNUSED:'VALID — CURRENTLY UNUSED',USED:'ALREADY USED',CANCELLED:'CANCELLED',REFUNDED:'REFUNDED',NOT_FOUND:'NOT FOUND'}[state];
-    box.className='result show '+(state==='VALID_UNUSED'?'valid':'invalid');
-    box.innerHTML='<h4>'+escapeHtml(title)+'</h4><p><b>Ticket ID:</b> '+escapeHtml(id)+'<br><b>Status:</b> '+escapeHtml(state.replaceAll('_',' '))+(data.eventName?'<br><b>Event:</b> '+escapeHtml(String(data.eventName)):'')+'</p><div class="public-warning">Public lookup never displays a private entry QR or barcode.</div>';
-  }catch(error){
-    box.className='result show invalid';
-    box.innerHTML='<h4>VERIFICATION UNAVAILABLE</h4><p>The secure ticket service is not connected or could not be reached. No ticket status has been confirmed. Contact HIT KENYA ticket support.</p>';
-  }
+  if(typeof window.HKTicketVerify==='function')return window.HKTicketVerify();
+  const box=document.getElementById('verifyResult');box.className='result show invalid';box.textContent='Verification unavailable. Please refresh the page.';
 }
 
 function showPrivateTicket(){
@@ -3708,5 +3687,6 @@ const destinations=[...header.querySelectorAll('.hk-nav-links a,.hk-nav-dropdown
 </script><script src="assets/localization/core.js"></script><script src="assets/localization/fx.js"></script><script src="assets/localization/selectors.js"></script>
 <script src="assets/discover/menu.js"></script>
 <script id="hk-listing-entry-links">(()=>{const css=document.createElement('style');css.textContent='.hk-listing-route-entry{display:flex;flex-wrap:wrap;gap:8px;align-items:center;max-width:1280px;margin:12px auto;padding:0 16px}.hk-listing-route-entry a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid #70592b;border-radius:9px;background:#19150e;color:#ffc54b;font-weight:700;font-size:12px}.hk-listing-route-entry[hidden]{display:none!important}';document.head.append(css);const bar=document.createElement('div');bar.className='hk-listing-route-entry';bar.hidden=true;bar.innerHTML='<a href="list/venue/">List a venue</a><a href="list/property/">Register a property</a><a href="list/car-hire/">Register car hire</a><a href="listings/">Browse provider listings</a><a href="dashboard/">My listings</a>';document.getElementById('hk-main-header').after(bar);const update=()=>{bar.hidden=!/marketplace|vendors|vendor-facilitation|venues|stays|cars|tours|travel|services/i.test(location.hash+' '+location.search)};addEventListener('hashchange',update);addEventListener('popstate',update);document.addEventListener('click',()=>setTimeout(update,100));update()})();</script><script src="assets/listings/legacy-media.js?v=20261207b" defer></script>
+<script src="assets/workforce/config.js" defer></script><script src="assets/ticketing/public-verify.js?v=1" defer></script>
 </body>
 </html>
